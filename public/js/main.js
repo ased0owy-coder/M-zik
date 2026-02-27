@@ -89,6 +89,7 @@ function openGame(gameKey) {
       <div class="pkg-amount">${pkg.amount}</div>
       <div class="pkg-price" style="color: ${color}">$${pkg.price}</div>
       <div class="pkg-currency">دولار أمريكي</div>
+      ${pkg.description ? `<div class="pkg-description">${pkg.description}</div>` : ''}
       <button class="pkg-select-btn">اختر هذه الباقة</button>
     </div>
   `).join('');

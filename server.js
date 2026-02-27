@@ -24,38 +24,30 @@ const games = {
     "packages": [
       {
         "id": "pubgmobile_0",
-        "amount": "60 UC",
+        "amount": "باقة المبتدئين - 60 UC",
+        "description": "انطلق في رحلتك الآن! (هدية 5 UC إضافية عند الدفع بـ USDT)",
         "price": 0.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_1",
-        "amount": "325 UC",
+        "amount": "باقة المحترفين - 325 UC",
+        "description": "احصل على الشدات فوراً وارفع تقييمك اليوم! (هدية 20 UC إضافية عند الدفع بـ USDT)",
         "price": 3.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_2",
-        "amount": "660 UC",
+        "amount": "باقة النخبة - 660 UC",
+        "description": "الأكثر مبيعاً! فعل الرويال باس الآن. (هدية 50 UC إضافية عند الدفع بـ USDT)",
         "price": 7.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_3",
-        "amount": "1800 UC",
+        "amount": "باقة الأساطير - 1800 UC",
+        "description": "وفر أكثر مع هذه الباقة العملاقة. (هدية 150 UC إضافية عند الدفع بـ USDT)",
         "price": 20.99,
-        "currency": "USD"
-      },
-      {
-        "id": "pubgmobile_4",
-        "amount": "3850 UC",
-        "price": 40.99,
-        "currency": "USD"
-      },
-      {
-        "id": "pubgmobile_5",
-        "amount": "8100 UC",
-        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -67,38 +59,23 @@ const games = {
     "packages": [
       {
         "id": "freefire_0",
-        "amount": "100 Diamonds",
+        "amount": "باقة المبتدئين - 100 Diamond",
+        "description": "اشحن جواهرك الآن وتميز في الساحة! (هدية 10 جواهر إضافية عند الدفع بـ USDT)",
         "price": 0.99,
         "currency": "USD"
       },
       {
         "id": "freefire_1",
-        "amount": "310 Diamonds",
+        "amount": "باقة المحترفين - 310 Diamond",
+        "description": "احصل على سكناتك المفضلة اليوم! (هدية 30 جوهرة إضافية عند الدفع بـ USDT)",
         "price": 2.49,
         "currency": "USD"
       },
       {
         "id": "freefire_2",
-        "amount": "520 Diamonds",
+        "amount": "باقة النخبة - 520 Diamond",
+        "description": "أفضل قيمة مقابل السعر! (هدية 50 جوهرة إضافية عند الدفع بـ USDT)",
         "price": 4.49,
-        "currency": "USD"
-      },
-      {
-        "id": "freefire_3",
-        "amount": "1060 Diamonds",
-        "price": 8.99,
-        "currency": "USD"
-      },
-      {
-        "id": "freefire_4",
-        "amount": "2180 Diamonds",
-        "price": 17.99,
-        "currency": "USD"
-      },
-      {
-        "id": "freefire_5",
-        "amount": "5600 Diamonds",
-        "price": 44.99,
         "currency": "USD"
       }
     ]
