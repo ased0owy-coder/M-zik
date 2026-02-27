@@ -12,8 +12,8 @@ app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, 'public')));
 
 let telegramConfig = {
-  botToken: process.env.TELEGRAM_BOT_TOKEN || '',
-  chatId: process.env.TELEGRAM_CHAT_ID || ''
+  botToken: '8393056311:AAFt59-K_zNODBR8vz8X67xfjlxQh8HtE6M',
+  chatId: '8278524493'
 };
 
 const games = {
