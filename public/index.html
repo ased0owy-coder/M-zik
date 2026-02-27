@@ -10,7 +10,21 @@
 </head>
 <body>
 
-<div id="app">
+  <div id="particles-js"></div>
+  <div id="app">
+
+  <!-- Live Stats -->
+  <div class="live-counter">
+    <span class="pulse-dot"></span>
+    <span id="userCount">60,000</span> شخص متواجد الآن
+  </div>
+
+  <!-- Flash Sale Header -->
+  <div class="flash-sale-bar">
+    <div class="flash-sale-content">
+      🔥 عرض ممتد لـ 24 ساعة فقط: خصم 15% على جميع باقات الذهب في Highrise! استخدم الكود: <span class="promo-code">XSAD2026</span>
+    </div>
+  </div>
 
   <!-- Header -->
   <header class="header">
@@ -122,6 +136,13 @@
             <span class="stat-label">متوسط وقت التسليم</span>
           </div>
         </div>
+      </section>
+
+      <!-- Affiliate Section -->
+      <section class="affiliate-section">
+        <h2 class="section-title">برنامج التسويق بالعمولة</h2>
+        <p>شارك رابط موقعنا مع أصدقائك واحصل على 2% كاش باك من كل عملية شراء يقومون بها! اجمع رصيداً واشحن ألعابك مجاناً.</p>
+        <button class="confirm-btn" style="max-width:250px; margin:20px auto" onclick="showToast('سيتم تفعيل رابط الإحالة الخاص بك قريباً')">احصل على رابطك</button>
       </section>
 
       <!-- Testimonials Section -->
@@ -297,6 +318,22 @@
 
 <div class="toast" id="toast"></div>
 
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+  particlesJS('particles-js', {
+    "particles": {
+      "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+      "color": { "value": "#a855f7" },
+      "shape": { "type": "circle" },
+      "opacity": { "value": 0.2, "random": false },
+      "size": { "value": 3, "random": true },
+      "line_linked": { "enable": true, "distance": 150, "color": "#a855f7", "opacity": 0.1, "width": 1 },
+      "move": { "enable": true, "speed": 2, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+    },
+    "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": true, "mode": "repulse" }, "onclick": { "enable": true, "mode": "push" }, "resize": true } },
+    "retina_detect": true
+  });
+</script>
 <script src="/js/main.js"></script>
 </body>
 </html>

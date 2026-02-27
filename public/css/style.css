@@ -18,6 +18,138 @@ body {
   padding: 0 20px;
 }
 
+/* LIVE COUNTER */
+.live-counter {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 0 rgba(34, 197, 94, 0.4);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+/* FLASH SALE BAR */
+.flash-sale-bar {
+  background: linear-gradient(90deg, #f53d3d, #f5a623);
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 4px 15px rgba(245, 61, 61, 0.3);
+  overflow: hidden;
+}
+.promo-code {
+  background: rgba(0,0,0,0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px dashed #fff;
+  margin: 0 5px;
+}
+
+/* LIVE FEED NOTIFICATION */
+.live-feed-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(26, 26, 46, 0.95);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  z-index: 10000;
+  transform: translateX(150%);
+  transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.live-feed-toast.show { transform: translateX(0); }
+.live-feed-icon { color: #22c55e; font-size: 18px; }
+
+/* GLOW EFFECT FOR BUTTONS */
+.confirm-btn {
+  animation: buttonGlow 3s infinite;
+}
+@keyframes buttonGlow {
+  0% { box-shadow: 0 8px 25px rgba(168, 85, 247, 0.35); }
+  50% { box-shadow: 0 8px 35px rgba(168, 85, 247, 0.7), 0 0 20px rgba(168, 85, 247, 0.4); }
+  100% { box-shadow: 0 8px 25px rgba(168, 85, 247, 0.35); }
+}
+
+/* VIP LEVELS */
+.vip-badges {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+.vip-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.vip-bronze { background: #cd7f32; color: #fff; }
+.vip-gold { background: #ffd700; color: #000; }
+.vip-legendary { background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000); background-size: 400%; animation: rainbow 20s linear infinite; color: #fff; }
+@keyframes rainbow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+/* AFFILIATE SECTION */
+.affiliate-section {
+  background: rgba(168, 85, 247, 0.1);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+/* PARTICLES BACKGROUND */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* FORM NOTES */
+.id-note {
+  font-size: 11px;
+  color: #f53d3d;
+  margin-top: 5px;
+  display: block;
+}
+.account-note {
+  font-size: 11px;
+  color: #a855f7;
+  margin-top: 5px;
+  display: block;
+}
+
 /* HEADER */
 .header {
   background: rgba(13, 13, 26, 0.95);

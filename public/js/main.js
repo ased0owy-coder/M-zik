@@ -4,10 +4,45 @@ let selectedPackage = null;
 let infoSent = false;
 
 async function init() {
-  const res = await fetch('/api/games');
-  gamesData = await res.json();
-  renderGames(); updateAuthUI(); updateAuthUI();
-}
+    const res = await fetch('/api/games');
+    gamesData = await res.json();
+    renderGames(); updateAuthUI();
+    initLiveCounter();
+    initLiveFeed();
+  }
+
+  function initLiveCounter() {
+    let count = 60000;
+    const el = document.getElementById('userCount');
+    if (!el) return;
+    setInterval(() => {
+      const change = Math.floor(Math.random() * 21) - 10;
+      count += change;
+      el.textContent = count.toLocaleString();
+    }, 3000);
+  }
+
+  function initLiveFeed() {
+    const feeds = [
+      "✅ فلان (من السعودية) اشترى للتو 5000 شدة ببجي.",
+      "✅ مستخدم جديد من مصر قام بشحن 2000 جولد Highrise.",
+      "🔥 تم معالجة 12 طلب في آخر ساعة!",
+      "✅ تم شحن 10000 روبوكس بنجاح لمستخدم من الإمارات.",
+      "🔥 باقة الأساطير في فري فاير عليها طلب عالي الآن!"
+    ];
+    
+    const container = document.createElement('div');
+    container.id = 'liveFeed';
+    container.className = 'live-feed-toast';
+    document.body.appendChild(container);
+
+    setInterval(() => {
+      const msg = feeds[Math.floor(Math.random() * feeds.length)];
+      container.innerHTML = `<i class="fas fa-check-circle live-feed-icon"></i> <span>${msg}</span>`;
+      container.classList.add('show');
+      setTimeout(() => container.classList.remove('show'), 5000);
+    }, 15000);
+  }
 
 function renderGames(data = gamesData) {
   const grid = document.getElementById('gamesGrid');
@@ -106,38 +141,58 @@ function selectPackage(pkgId) {
 }
 
 function openCheckout() {
-  if (!selectedGame || !selectedPackage) return;
-  infoSent = false;
+    if (!selectedGame || !selectedPackage) return;
+    infoSent = false;
 
-  const game = gamesData[selectedGame];
-  const pkg = game.packages.find(p => p.id === selectedPackage);
+    const game = gamesData[selectedGame];
+    const pkg = game.packages.find(p => p.id === selectedPackage);
 
-  document.getElementById('orderSummary').innerHTML = `
-    <h3>📋 ملخص الطلب</h3>
-    <div class="summary-row">
-      <span class="summary-label">اللعبة</span>
-      <span class="summary-value">${game.name}</span>
-    </div>
-    <div class="summary-row">
-      <span class="summary-label">الباقة</span>
-      <span class="summary-value">${pkg.amount}</span>
-    </div>
-    <div class="summary-row">
-      <span class="summary-label">الإجمالي</span>
-      <span class="summary-price">$${pkg.price}</span>
-    </div>
-  `;
+    document.getElementById('orderSummary').innerHTML = `
+      <h3>📋 ملخص الطلب</h3>
+      <div class="summary-row">
+        <span class="summary-label">اللعبة</span>
+        <span class="summary-value">${game.name}</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">الباقة</span>
+        <span class="summary-value">${pkg.amount}</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">الإجمالي</span>
+        <span class="summary-price">${pkg.price}</span>
+      </div>
+      <div class="vip-badges">
+        <span class="vip-badge vip-bronze">مستوى برونزي</span>
+        <span class="vip-badge vip-gold">مستوى ذهبي (خصم 5%)</span>
+      </div>
+    `;
 
-  document.getElementById('playerId').value = '';
-  document.getElementById('playerName').value = '';
-  document.getElementById('walletType').value = '';
-  document.getElementById('walletAddress').value = '';
-  document.getElementById('walletStatus').textContent = '';
-  document.getElementById('walletHint').textContent = '';
-  document.getElementById('walletCheckResult').style.display = 'none';
+    const isIdGame = selectedGame.includes('pubg') || selectedGame.includes('freefire');
+    const playerIdLabel = isIdGame ? 'رقم الـ ID الخاص بك' : 'اسم المستخدم (Username)';
+    const playerIdPlaceholder = isIdGame ? 'يرجى إدخال رقم الـ ID بدقة' : 'أدخل اسم المستخدم';
+    const playerNote = isIdGame 
+      ? '<span class="id-note">تأكد من اسم اللاعب الظاهر؛ نحن غير مسؤولين عن الشحن لـ ID خاطئ.</span>'
+      : '<span class="account-note">يرجى تزويدنا بطريقة تسجيل الدخول (Google/Email) وتغيير كلمة السر لمؤقتة.</span>';
 
-  showPage('checkout');
-}
+    const playerIdInput = document.getElementById('playerId');
+    if (playerIdInput) {
+      const parent = playerIdInput.parentElement;
+      parent.innerHTML = `
+        <label>${playerIdLabel} <span class="required">*</span></label>
+        <input type="text" id="playerId" placeholder="${playerIdPlaceholder}" oninput="onInfoChange()" />
+        ${playerNote}
+      `;
+    }
+
+    document.getElementById('playerName').value = '';
+    document.getElementById('walletType').value = '';
+    document.getElementById('walletAddress').value = '';
+    document.getElementById('walletStatus').textContent = '';
+    document.getElementById('walletHint').textContent = '';
+    document.getElementById('walletCheckResult').style.display = 'none';
+
+    showPage('checkout');
+  }
 
 function goBackToGame() {
   showPage('game');
