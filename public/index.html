@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر الخدمات الرقمية</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">متجر الخدمات الرقمية</span>
+        </div>
+        <nav class="nav">
+          <button class="nav-btn active" onclick="showPage('home')">الرئيسية</button>
+          <button class="nav-btn" onclick="showPage('admin')">⚙️ الإعدادات</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME PAGE -->
+  <div id="page-home" class="page active">
+    <div class="hero">
+      <div class="container">
+        <h1 class="hero-title">متجر الخدمات الرقمية</h1>
+        <p class="hero-sub">شحن فوري وآمن لجميع الألعاب</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="section-title">اختر لعبتك</h2>
+      <div class="games-grid" id="gamesGrid"></div>
+    </div>
+  </div>
+
+  <!-- GAME PAGE -->
+  <div id="page-game" class="page">
+    <div class="container">
+      <button class="back-btn" onclick="showPage('home')">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+      <div class="game-header" id="gameHeader"></div>
+      <div class="packages-grid" id="packagesGrid"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT PAGE -->
+  <div id="page-checkout" class="page">
+    <div class="container">
+      <button class="back-btn" onclick="goBackToGame()">
+        <i class="fas fa-arrow-right"></i> رجوع
+      </button>
+
+      <div class="checkout-wrapper">
+        <div class="order-summary" id="orderSummary"></div>
+
+        <div class="checkout-form">
+          <h3 class="form-title"><i class="fas fa-user"></i> معلومات اللاعب</h3>
+
+          <div class="form-group">
+            <label>ID اللاعب <span class="required">*</span></label>
+            <input type="text" id="playerId" placeholder="أدخل ID اللاعب" oninput="onInfoChange()" />
+          </div>
+
+          <div class="form-group">
+            <label>اسم اللاعب</label>
+            <input type="text" id="playerName" placeholder="أدخل اسم اللاعب (اختياري)" oninput="onInfoChange()" />
+          </div>
+
+          <h3 class="form-title" style="margin-top:24px"><i class="fas fa-wallet"></i> معلومات الدفع</h3>
+
+          <div class="form-group">
+            <label>نوع المحفظة <span class="required">*</span></label>
+            <select id="walletType" onchange="onWalletTypeChange()">
+              <option value="">-- اختر نوع المحفظة --</option>
+              <option value="usdt_trc20">USDT TRC20 (Tron)</option>
+              <option value="usdt_erc20">USDT ERC20 (Ethereum)</option>
+              <option value="btc">Bitcoin (BTC)</option>
+              <option value="paypal">PayPal</option>
+              <option value="other">أخرى</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>عنوان المحفظة / الإيميل <span class="required">*</span></label>
+            <div class="wallet-input-wrap">
+              <input type="text" id="walletAddress" placeholder="أدخل عنوان المحفظة" oninput="onWalletChange()" />
+              <div class="wallet-status" id="walletStatus"></div>
+            </div>
+            <div class="wallet-hint" id="walletHint"></div>
+          </div>
+
+          <div class="wallet-check-result" id="walletCheckResult" style="display:none"></div>
+
+          <button class="confirm-btn" id="confirmBtn" onclick="confirmPurchase()">
+            <i class="fas fa-check-circle"></i> تأكيد الطلب
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS PAGE -->
+  <div id="page-success" class="page">
+    <div class="container">
+      <div class="success-card">
+        <div class="success-icon">✅</div>
+        <h2>تم استلام طلبك!</h2>
+        <p>سيتم التواصل معك في أقرب وقت لإتمام الشحن</p>
+        <div class="order-id" id="orderId"></div>
+        <button class="confirm-btn" onclick="showPage('home')" style="margin-top:24px">
+          <i class="fas fa-home"></i> العودة للرئيسية
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN PAGE -->
+  <div id="page-admin" class="page">
+    <div class="container">
+      <div class="admin-card">
+        <h2 class="admin-title"><i class="fab fa-telegram"></i> إعدادات بوت تلغرام</h2>
+        <p class="admin-desc">أدخل معلومات بوت تلغرام لاستقبال الطلبات والإشعارات</p>
+
+        <div class="form-group">
+          <label>توكن البوت (Bot Token)</label>
+          <input type="password" id="botToken" placeholder="123456789:ABC-DEF1234..." />
+          <small class="hint">احصل عليه من @BotFather على تلغرام</small>
+        </div>
+
+        <div class="form-group">
+          <label>Chat ID / معرف المحادثة</label>
+          <input type="text" id="chatId" placeholder="مثال: 123456789 أو -100123456789" />
+          <small class="hint">يمكنك الحصول عليه من @userinfobot</small>
+        </div>
+
+        <div class="admin-status" id="adminStatus"></div>
+
+        <button class="confirm-btn" onclick="saveTelegramConfig()">
+          <i class="fas fa-save"></i> حفظ الإعدادات
+        </button>
+
+        <div class="admin-info-box">
+          <h4>📌 كيفية إعداد البوت:</h4>
+          <ol>
+            <li>افتح تلغرام وابحث عن <b>@BotFather</b></li>
+            <li>أرسل <code>/newbot</code> وأعطه اسم</li>
+            <li>انسخ الـ Token وضعه هنا</li>
+            <li>ابحث عن <b>@userinfobot</b> واحصل على Chat ID الخاص بك</li>
+            <li>اضغط "حفظ الإعدادات" وستصلك رسالة تأكيد</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
