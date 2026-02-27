@@ -11,30 +11,17 @@ async function init() {
 
 function renderGames() {
   const grid = document.getElementById('gamesGrid');
-  const colorMap = {
-    pubg: { color: '#f5a623', light: 'rgba(245,166,35,0.08)' },
-    freefire: { color: '#ff5722', light: 'rgba(255,87,34,0.08)' },
-    highrise: { color: '#9c27b0', light: 'rgba(156,39,176,0.08)' },
-    roblox: { color: '#ef4444', light: 'rgba(239,68,68,0.08)' },
-    fortnite: { color: '#3b82f6', light: 'rgba(59,130,246,0.08)' },
-    league: { color: '#10b981', light: 'rgba(16,185,129,0.08)' },
-    eafc: { color: '#facc15', light: 'rgba(250,204,21,0.08)' },
-    codm: { color: '#4b5563', light: 'rgba(75,85,99,0.08)' },
-    mobilelegends: { color: '#ec4899', light: 'rgba(236,72,153,0.08)' },
-    tiktok: { color: '#000000', light: 'rgba(0,0,0,0.08)' },
-    valorant: { color: '#fa4454', light: 'rgba(250,68,84,0.08)' },
-    clash: { color: '#854d0e', light: 'rgba(133,77,14,0.08)' }
-  };
-
+  
   grid.innerHTML = Object.entries(gamesData).map(([key, game]) => {
-    const c = colorMap[key] || { color: '#a855f7', light: 'rgba(168,85,247,0.08)' };
+    const color = game.color || '#a855f7';
+    const lightColor = color + '14'; // approx 0.08 alpha
     return `
       <div class="game-card" onclick="openGame('${key}')"
-           style="--game-color: ${c.color}; --game-color-light: ${c.light}">
+           style="--game-color: ${color}; --game-color-light: ${lightColor}">
         <span class="game-icon">${game.icon}</span>
         <div class="game-name">${game.name}</div>
         <div class="game-packages-count">${game.packages.length} باقات متاحة</div>
-        <button class="game-btn" style="background: ${c.color}">تسوق الآن</button>
+        <button class="game-btn" style="background: ${color}">تسوق الآن</button>
       </div>
     `;
   }).join('');
@@ -45,22 +32,7 @@ function openGame(gameKey) {
   selectedPackage = null;
   infoSent = false;
   const game = gamesData[gameKey];
-
-  const colorMap = {
-    pubg: '#f5a623',
-    freefire: '#ff5722',
-    highrise: '#9c27b0',
-    roblox: '#ef4444',
-    fortnite: '#3b82f6',
-    league: '#10b981',
-    eafc: '#facc15',
-    codm: '#4b5563',
-    mobilelegends: '#ec4899',
-    tiktok: '#000000',
-    valorant: '#fa4454',
-    clash: '#854d0e'
-  };
-  const color = colorMap[gameKey] || '#a855f7';
+  const color = game.color || '#a855f7';
 
   document.getElementById('gameHeader').innerHTML = `
     <span class="game-header-icon">${game.icon}</span>
