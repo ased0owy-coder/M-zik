@@ -14,7 +14,16 @@ function renderGames() {
   const colorMap = {
     pubg: { color: '#f5a623', light: 'rgba(245,166,35,0.08)' },
     freefire: { color: '#ff5722', light: 'rgba(255,87,34,0.08)' },
-    highrise: { color: '#9c27b0', light: 'rgba(156,39,176,0.08)' }
+    highrise: { color: '#9c27b0', light: 'rgba(156,39,176,0.08)' },
+    roblox: { color: '#ef4444', light: 'rgba(239,68,68,0.08)' },
+    fortnite: { color: '#3b82f6', light: 'rgba(59,130,246,0.08)' },
+    league: { color: '#10b981', light: 'rgba(16,185,129,0.08)' },
+    eafc: { color: '#facc15', light: 'rgba(250,204,21,0.08)' },
+    codm: { color: '#4b5563', light: 'rgba(75,85,99,0.08)' },
+    mobilelegends: { color: '#ec4899', light: 'rgba(236,72,153,0.08)' },
+    tiktok: { color: '#000000', light: 'rgba(0,0,0,0.08)' },
+    valorant: { color: '#fa4454', light: 'rgba(250,68,84,0.08)' },
+    clash: { color: '#854d0e', light: 'rgba(133,77,14,0.08)' }
   };
 
   grid.innerHTML = Object.entries(gamesData).map(([key, game]) => {
@@ -40,7 +49,16 @@ function openGame(gameKey) {
   const colorMap = {
     pubg: '#f5a623',
     freefire: '#ff5722',
-    highrise: '#9c27b0'
+    highrise: '#9c27b0',
+    roblox: '#ef4444',
+    fortnite: '#3b82f6',
+    league: '#10b981',
+    eafc: '#facc15',
+    codm: '#4b5563',
+    mobilelegends: '#ec4899',
+    tiktok: '#000000',
+    valorant: '#fa4454',
+    clash: '#854d0e'
   };
   const color = colorMap[gameKey] || '#a855f7';
 
@@ -247,32 +265,6 @@ async function confirmPurchase() {
   }
 }
 
-async function saveTelegramConfig() {
-  const botToken = document.getElementById('botToken').value.trim();
-  const chatId = document.getElementById('chatId').value.trim();
-  const statusEl = document.getElementById('adminStatus');
-
-  statusEl.className = 'admin-status';
-  statusEl.textContent = '⏳ جارٍ التحقق من البوت...';
-  statusEl.style.display = 'block';
-
-  const res = await fetch('/api/telegram-config', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ botToken, chatId })
-  });
-
-  const data = await res.json();
-
-  if (data.success) {
-    statusEl.className = 'admin-status success';
-    statusEl.textContent = `✅ تم الحفظ بنجاح! البوت: @${data.botName} - تم إرسال رسالة تجريبية`;
-  } else {
-    statusEl.className = 'admin-status error';
-    statusEl.textContent = '❌ ' + data.error;
-  }
-}
-
 function showPage(name) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById('page-' + name).classList.add('active');
@@ -280,7 +272,7 @@ function showPage(name) {
 
   document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
   if (name === 'home') document.querySelectorAll('.nav-btn')[0].classList.add('active');
-  if (name === 'admin') document.querySelectorAll('.nav-btn')[1].classList.add('active');
+  if (name === 'help') document.querySelectorAll('.nav-btn')[1].classList.add('active');
 }
 
 function showToast(msg) {

@@ -22,7 +22,7 @@
         </div>
         <nav class="nav">
           <button class="nav-btn active" onclick="showPage('home')">الرئيسية</button>
-          <button class="nav-btn" onclick="showPage('admin')">⚙️ الإعدادات</button>
+          <button class="nav-btn" onclick="showPage('help')">❓ مساعدة</button>
         </nav>
       </div>
     </div>
@@ -125,41 +125,44 @@
     </div>
   </div>
 
-  <!-- ADMIN PAGE -->
-  <div id="page-admin" class="page">
+  <!-- HELP PAGE -->
+  <div id="page-help" class="page">
     <div class="container">
-      <div class="admin-card">
-        <h2 class="admin-title"><i class="fab fa-telegram"></i> إعدادات بوت تلغرام</h2>
-        <p class="admin-desc">أدخل معلومات بوت تلغرام لاستقبال الطلبات والإشعارات</p>
-
-        <div class="form-group">
-          <label>توكن البوت (Bot Token)</label>
-          <input type="password" id="botToken" placeholder="123456789:ABC-DEF1234..." />
-          <small class="hint">احصل عليه من @BotFather على تلغرام</small>
+      <div class="help-card">
+        <h2 class="help-title"><i class="fas fa-question-circle"></i> كيفية الشراء من المتجر</h2>
+        <div class="help-content">
+          <div class="help-step">
+            <span class="step-num">1</span>
+            <div class="step-text">
+              <h4>اختر اللعبة</h4>
+              <p>من الصفحة الرئيسية، اختر اللعبة التي ترغب بشحنها (مثل PUBG أو Free Fire).</p>
+            </div>
+          </div>
+          <div class="help-step">
+            <span class="step-num">2</span>
+            <div class="step-text">
+              <h4>اختر الباقة</h4>
+              <p>اختر كمية الجواهر أو الشدات التي تناسبك واضغط على "اختر هذه الباقة".</p>
+            </div>
+          </div>
+          <div class="help-step">
+            <span class="step-num">3</span>
+            <div class="step-text">
+              <h4>أدخل معلوماتك</h4>
+              <p>أدخل ID اللاعب الخاص بك بشكل صحيح، ثم أدخل عنوان محفظتك التي ستقوم بالدفع من خلالها.</p>
+            </div>
+          </div>
+          <div class="help-step">
+            <span class="step-num">4</span>
+            <div class="step-text">
+              <h4>تأكيد الطلب</h4>
+              <p>اضغط على "تأكيد الطلب"، وسيتم إرسال طلبك فوراً للإدارة. سيتم التواصل معك عبر وسيلة الدفع المدخلة لإتمام العملية وشحن حسابك.</p>
+            </div>
+          </div>
         </div>
-
-        <div class="form-group">
-          <label>Chat ID / معرف المحادثة</label>
-          <input type="text" id="chatId" placeholder="مثال: 123456789 أو -100123456789" />
-          <small class="hint">يمكنك الحصول عليه من @userinfobot</small>
-        </div>
-
-        <div class="admin-status" id="adminStatus"></div>
-
-        <button class="confirm-btn" onclick="saveTelegramConfig()">
-          <i class="fas fa-save"></i> حفظ الإعدادات
+        <button class="confirm-btn" onclick="showPage('home')" style="margin-top:30px">
+          <i class="fas fa-shopping-cart"></i> ابدأ التسوق الآن
         </button>
-
-        <div class="admin-info-box">
-          <h4>📌 كيفية إعداد البوت:</h4>
-          <ol>
-            <li>افتح تلغرام وابحث عن <b>@BotFather</b></li>
-            <li>أرسل <code>/newbot</code> وأعطه اسم</li>
-            <li>انسخ الـ Token وضعه هنا</li>
-            <li>ابحث عن <b>@userinfobot</b> واحصل على Chat ID الخاص بك</li>
-            <li>اضغط "حفظ الإعدادات" وستصلك رسالة تأكيد</li>
-          </ol>
-        </div>
       </div>
     </div>
   </div>

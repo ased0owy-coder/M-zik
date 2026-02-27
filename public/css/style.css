@@ -540,6 +540,64 @@ body {
   font-weight: 600;
 }
 
+/* HELP */
+.help-card {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 40px;
+}
+
+.help-title {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a855f7;
+}
+
+.help-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.help-step {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.step-num {
+  background: #a855f7;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(168,85,247,0.3);
+}
+
+.step-text h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.step-text p {
+  color: rgba(255,255,255,0.6);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 /* ADMIN */
 .admin-card {
   max-width: 600px;
