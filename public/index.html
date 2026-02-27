@@ -15,18 +15,54 @@
   <!-- Header -->
   <header class="header">
     <div class="container">
+      <div class="header-top-bar">
+        <span>تم تطوير هذا الموقع بواسطة فريق XSAD مع اتفاقية 🟢</span>
+      </div>
       <div class="header-content">
         <div class="logo">
           <span class="logo-icon">⚡</span>
-          <span class="logo-text">متجر الخدمات الرقمية</span>
+          <span class="logo-text">متجر XSAD الرقمي</span>
         </div>
-        <nav class="nav">
-          <button class="nav-btn active" onclick="showPage('home')">الرئيسية</button>
-          <button class="nav-btn" onclick="showPage('help')">❓ مساعدة</button>
-        </nav>
+        <div class="header-actions">
+          <div class="search-container">
+            <input type="text" id="gameSearch" placeholder="ابحث عن لعبتك..." oninput="filterGames()">
+            <i class="fas fa-search search-icon"></i>
+          </div>
+          <button class="menu-toggle" onclick="toggleSidebar()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
       </div>
     </div>
   </header>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <h3>القائمة</h3>
+      <button class="close-sidebar" onclick="toggleSidebar()">&times;</button>
+    </div>
+    <div class="sidebar-content">
+      <div class="auth-section">
+        <h4>تسجيل الدخول</h4>
+        <div class="auth-buttons">
+          <button class="auth-btn google" onclick="socialLogin('Google')"><i class="fab fa-google"></i> جوجل</button>
+          <button class="auth-btn facebook" onclick="socialLogin('Facebook')"><i class="fab fa-facebook-f"></i> فيسبوك</button>
+          <button class="auth-btn email" onclick="showEmailAuth()"><i class="fas fa-envelope"></i> البريد الإلكتروني</button>
+        </div>
+        <p class="auth-divider">أو</p>
+        <button class="auth-btn register" onclick="showRegister()">إنشاء حساب جديد</button>
+      </div>
+      <hr>
+      <div class="settings-section">
+        <h4>الإعدادات</h4>
+        <button class="settings-btn" onclick="toggleTheme()"><i class="fas fa-moon"></i> الوضع الليلي</button>
+        <button class="settings-btn" onclick="showPage('help'); toggleSidebar();"><i class="fas fa-info-circle"></i> عن المتجر</button>
+        <button class="settings-btn" onclick="showToast('سيتم تفعيل الموقع على واجهة الهاتف قريباً')"><i class="fas fa-mobile-alt"></i> واجهة الهاتف</button>
+      </div>
+    </div>
+  </div>
+  <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
 
   <!-- HOME PAGE -->
   <div id="page-home" class="page active">

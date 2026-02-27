@@ -9,12 +9,17 @@ async function init() {
   renderGames();
 }
 
-function renderGames() {
+function renderGames(data = gamesData) {
   const grid = document.getElementById('gamesGrid');
   
-  grid.innerHTML = Object.entries(gamesData).map(([key, game]) => {
+  if (Object.keys(data).length === 0) {
+    grid.innerHTML = '<div class="no-results">لم يتم العثور على نتائج</div>';
+    return;
+  }
+
+  grid.innerHTML = Object.entries(data).map(([key, game]) => {
     const color = game.color || '#a855f7';
-    const lightColor = color + '14'; // approx 0.08 alpha
+    const lightColor = color + '14'; 
     return `
       <div class="game-card" onclick="openGame('${key}')"
            style="--game-color: ${color}; --game-color-light: ${lightColor}">
@@ -25,6 +30,39 @@ function renderGames() {
       </div>
     `;
   }).join('');
+}
+
+function filterGames() {
+  const term = document.getElementById('gameSearch').value.toLowerCase();
+  const filtered = {};
+  Object.entries(gamesData).forEach(([key, game]) => {
+    if (game.name.toLowerCase().includes(term)) {
+      filtered[key] = game;
+    }
+  });
+  renderGames(filtered);
+}
+
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('active');
+  document.getElementById('overlay').classList.toggle('active');
+}
+
+function socialLogin(provider) {
+  showToast(`تسجيل الدخول عبر ${provider} قيد التطوير...`);
+}
+
+function showEmailAuth() {
+  showToast('تسجيل الدخول بالبريد قيد التطوير...');
+}
+
+function showRegister() {
+  showToast('إنشاء حساب جديد قيد التطوير...');
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('dark-theme');
+  showToast('تم تغيير الوضع');
 }
 
 function openGame(gameKey) {
