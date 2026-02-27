@@ -26,28 +26,28 @@ const games = {
         "id": "pubgmobile_0",
         "amount": "باقة المبتدئين - 60 UC",
         "description": "انطلق في رحلتك الآن! (هدية 5 UC إضافية عند الدفع بـ USDT)",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_1",
         "amount": "باقة المحترفين - 325 UC",
         "description": "احصل على الشدات فوراً وارفع تقييمك اليوم! (هدية 20 UC إضافية عند الدفع بـ USDT)",
-        "price": 3.99,
+        "price": 3.59,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_2",
         "amount": "باقة النخبة - 660 UC",
         "description": "الأكثر مبيعاً! فعل الرويال باس الآن. (هدية 50 UC إضافية عند الدفع بـ USDT)",
-        "price": 7.99,
+        "price": 7.19,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_3",
         "amount": "باقة الأساطير - 1800 UC",
         "description": "وفر أكثر مع هذه الباقة العملاقة. (هدية 150 UC إضافية عند الدفع بـ USDT)",
-        "price": 20.99,
+        "price": 18.89,
         "currency": "USD"
       }
     ]
@@ -61,21 +61,21 @@ const games = {
         "id": "freefire_0",
         "amount": "باقة المبتدئين - 100 Diamond",
         "description": "اشحن جواهرك الآن وتميز في الساحة! (هدية 10 جواهر إضافية عند الدفع بـ USDT)",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_1",
         "amount": "باقة المحترفين - 310 Diamond",
         "description": "احصل على سكناتك المفضلة اليوم! (هدية 30 جوهرة إضافية عند الدفع بـ USDT)",
-        "price": 2.49,
+        "price": 2.24,
         "currency": "USD"
       },
       {
         "id": "freefire_2",
         "amount": "باقة النخبة - 520 Diamond",
         "description": "أفضل قيمة مقابل السعر! (هدية 50 جوهرة إضافية عند الدفع بـ USDT)",
-        "price": 4.49,
+        "price": 4.04,
         "currency": "USD"
       }
     ]
@@ -88,37 +88,37 @@ const games = {
       {
         "id": "highrise_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -131,31 +131,31 @@ const games = {
       {
         "id": "roblox_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -168,25 +168,25 @@ const games = {
       {
         "id": "fortnite_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -199,37 +199,37 @@ const games = {
       {
         "id": "callofdutymobile_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -242,37 +242,37 @@ const games = {
       {
         "id": "genshinimpact_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -285,37 +285,37 @@ const games = {
       {
         "id": "mobilelegends_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -328,31 +328,31 @@ const games = {
       {
         "id": "leagueoflegends_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -365,37 +365,37 @@ const games = {
       {
         "id": "valorant_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -408,31 +408,31 @@ const games = {
       {
         "id": "clashofclans_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -445,25 +445,25 @@ const games = {
       {
         "id": "apexlegendsmobile_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -476,31 +476,31 @@ const games = {
       {
         "id": "minecraft_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -513,37 +513,37 @@ const games = {
       {
         "id": "brawlstars_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -556,37 +556,37 @@ const games = {
       {
         "id": "clashroyale_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -599,31 +599,31 @@ const games = {
       {
         "id": "eafc24_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -636,37 +636,37 @@ const games = {
       {
         "id": "tiktok_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -679,31 +679,31 @@ const games = {
       {
         "id": "steamwallet_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -716,25 +716,25 @@ const games = {
       {
         "id": "playstationstore_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -747,25 +747,25 @@ const games = {
       {
         "id": "xboxgiftcard_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -778,19 +778,19 @@ const games = {
       {
         "id": "nintendoeshop_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -803,37 +803,37 @@ const games = {
       {
         "id": "pubgmobile_21_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_21_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_21_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_21_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_21_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_21_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -846,37 +846,37 @@ const games = {
       {
         "id": "freefire_22_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_22_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_22_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_22_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_22_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_22_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -889,37 +889,37 @@ const games = {
       {
         "id": "highrise_23_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_23_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_23_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_23_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_23_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_23_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -932,31 +932,31 @@ const games = {
       {
         "id": "roblox_24_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_24_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_24_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_24_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_24_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -969,25 +969,25 @@ const games = {
       {
         "id": "fortnite_25_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_25_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_25_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_25_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -1000,37 +1000,37 @@ const games = {
       {
         "id": "callofdutymobile_26_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_26_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_26_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_26_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_26_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_26_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1043,37 +1043,37 @@ const games = {
       {
         "id": "genshinimpact_27_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_27_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_27_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_27_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_27_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_27_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1086,37 +1086,37 @@ const games = {
       {
         "id": "mobilelegends_28_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_28_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_28_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_28_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_28_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_28_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1129,31 +1129,31 @@ const games = {
       {
         "id": "leagueoflegends_29_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_29_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_29_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_29_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_29_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -1166,37 +1166,37 @@ const games = {
       {
         "id": "valorant_30_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_30_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_30_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_30_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_30_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_30_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1209,31 +1209,31 @@ const games = {
       {
         "id": "clashofclans_31_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_31_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_31_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_31_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_31_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1246,25 +1246,25 @@ const games = {
       {
         "id": "apexlegendsmobile_32_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_32_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_32_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_32_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1277,31 +1277,31 @@ const games = {
       {
         "id": "minecraft_33_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_33_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_33_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_33_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_33_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -1314,37 +1314,37 @@ const games = {
       {
         "id": "brawlstars_34_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_34_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_34_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_34_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_34_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_34_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1357,37 +1357,37 @@ const games = {
       {
         "id": "clashroyale_35_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_35_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_35_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_35_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_35_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_35_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1400,31 +1400,31 @@ const games = {
       {
         "id": "eafc24_36_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_36_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_36_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_36_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_36_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1437,37 +1437,37 @@ const games = {
       {
         "id": "tiktok_37_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_37_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_37_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_37_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_37_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_37_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1480,31 +1480,31 @@ const games = {
       {
         "id": "steamwallet_38_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_38_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_38_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_38_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_38_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -1517,25 +1517,25 @@ const games = {
       {
         "id": "playstationstore_39_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_39_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_39_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_39_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -1548,25 +1548,25 @@ const games = {
       {
         "id": "xboxgiftcard_40_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_40_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_40_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_40_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -1579,19 +1579,19 @@ const games = {
       {
         "id": "nintendoeshop_41_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_41_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_41_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -1604,37 +1604,37 @@ const games = {
       {
         "id": "pubgmobile_42_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_42_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_42_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_42_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_42_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_42_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1647,37 +1647,37 @@ const games = {
       {
         "id": "freefire_43_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_43_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_43_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_43_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_43_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_43_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -1690,37 +1690,37 @@ const games = {
       {
         "id": "highrise_44_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_44_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_44_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_44_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_44_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_44_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1733,31 +1733,31 @@ const games = {
       {
         "id": "roblox_45_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_45_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_45_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_45_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_45_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1770,25 +1770,25 @@ const games = {
       {
         "id": "fortnite_46_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_46_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_46_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_46_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -1801,37 +1801,37 @@ const games = {
       {
         "id": "callofdutymobile_47_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_47_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_47_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_47_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_47_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_47_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1844,37 +1844,37 @@ const games = {
       {
         "id": "genshinimpact_48_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_48_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_48_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_48_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_48_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_48_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1887,37 +1887,37 @@ const games = {
       {
         "id": "mobilelegends_49_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_49_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_49_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_49_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_49_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_49_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -1930,31 +1930,31 @@ const games = {
       {
         "id": "leagueoflegends_50_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_50_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_50_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_50_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_50_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -1967,37 +1967,37 @@ const games = {
       {
         "id": "valorant_51_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_51_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_51_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_51_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_51_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_51_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2010,31 +2010,31 @@ const games = {
       {
         "id": "clashofclans_52_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_52_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_52_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_52_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_52_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2047,25 +2047,25 @@ const games = {
       {
         "id": "apexlegendsmobile_53_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_53_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_53_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_53_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2078,31 +2078,31 @@ const games = {
       {
         "id": "minecraft_54_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_54_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_54_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_54_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_54_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -2115,37 +2115,37 @@ const games = {
       {
         "id": "brawlstars_55_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_55_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_55_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_55_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_55_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_55_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2158,37 +2158,37 @@ const games = {
       {
         "id": "clashroyale_56_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_56_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_56_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_56_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_56_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_56_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2201,31 +2201,31 @@ const games = {
       {
         "id": "eafc24_57_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_57_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_57_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_57_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_57_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2238,37 +2238,37 @@ const games = {
       {
         "id": "tiktok_58_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_58_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_58_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_58_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_58_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_58_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2281,31 +2281,31 @@ const games = {
       {
         "id": "steamwallet_59_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_59_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_59_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_59_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_59_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -2318,25 +2318,25 @@ const games = {
       {
         "id": "playstationstore_60_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_60_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_60_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_60_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -2349,25 +2349,25 @@ const games = {
       {
         "id": "xboxgiftcard_61_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_61_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_61_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_61_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -2380,19 +2380,19 @@ const games = {
       {
         "id": "nintendoeshop_62_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_62_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_62_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -2405,37 +2405,37 @@ const games = {
       {
         "id": "pubgmobile_63_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_63_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_63_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_63_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_63_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_63_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2448,37 +2448,37 @@ const games = {
       {
         "id": "freefire_64_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_64_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_64_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_64_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_64_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_64_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -2491,37 +2491,37 @@ const games = {
       {
         "id": "highrise_65_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_65_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_65_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_65_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_65_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_65_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2534,31 +2534,31 @@ const games = {
       {
         "id": "roblox_66_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_66_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_66_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_66_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_66_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2571,25 +2571,25 @@ const games = {
       {
         "id": "fortnite_67_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_67_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_67_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_67_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -2602,37 +2602,37 @@ const games = {
       {
         "id": "callofdutymobile_68_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_68_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_68_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_68_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_68_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_68_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2645,37 +2645,37 @@ const games = {
       {
         "id": "genshinimpact_69_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_69_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_69_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_69_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_69_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_69_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2688,37 +2688,37 @@ const games = {
       {
         "id": "mobilelegends_70_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_70_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_70_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_70_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_70_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_70_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2731,31 +2731,31 @@ const games = {
       {
         "id": "leagueoflegends_71_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_71_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_71_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_71_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_71_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -2768,37 +2768,37 @@ const games = {
       {
         "id": "valorant_72_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_72_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_72_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_72_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_72_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_72_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2811,31 +2811,31 @@ const games = {
       {
         "id": "clashofclans_73_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_73_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_73_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_73_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_73_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2848,25 +2848,25 @@ const games = {
       {
         "id": "apexlegendsmobile_74_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_74_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_74_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_74_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2879,31 +2879,31 @@ const games = {
       {
         "id": "minecraft_75_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_75_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_75_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_75_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_75_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -2916,37 +2916,37 @@ const games = {
       {
         "id": "brawlstars_76_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_76_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_76_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_76_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_76_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_76_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -2959,37 +2959,37 @@ const games = {
       {
         "id": "clashroyale_77_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_77_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_77_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_77_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_77_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_77_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3002,31 +3002,31 @@ const games = {
       {
         "id": "eafc24_78_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_78_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_78_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_78_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_78_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3039,37 +3039,37 @@ const games = {
       {
         "id": "tiktok_79_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_79_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_79_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_79_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_79_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_79_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3082,31 +3082,31 @@ const games = {
       {
         "id": "steamwallet_80_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_80_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_80_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_80_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_80_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3119,25 +3119,25 @@ const games = {
       {
         "id": "playstationstore_81_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_81_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_81_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_81_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3150,25 +3150,25 @@ const games = {
       {
         "id": "xboxgiftcard_82_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_82_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_82_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_82_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3181,19 +3181,19 @@ const games = {
       {
         "id": "nintendoeshop_83_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_83_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_83_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -3206,37 +3206,37 @@ const games = {
       {
         "id": "pubgmobile_84_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_84_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_84_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_84_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_84_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_84_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3249,37 +3249,37 @@ const games = {
       {
         "id": "freefire_85_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_85_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_85_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_85_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_85_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_85_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -3292,37 +3292,37 @@ const games = {
       {
         "id": "highrise_86_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_86_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_86_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_86_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_86_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_86_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3335,31 +3335,31 @@ const games = {
       {
         "id": "roblox_87_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_87_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_87_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_87_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_87_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3372,25 +3372,25 @@ const games = {
       {
         "id": "fortnite_88_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_88_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_88_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_88_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -3403,37 +3403,37 @@ const games = {
       {
         "id": "callofdutymobile_89_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_89_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_89_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_89_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_89_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_89_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3446,37 +3446,37 @@ const games = {
       {
         "id": "genshinimpact_90_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_90_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_90_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_90_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_90_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_90_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3489,37 +3489,37 @@ const games = {
       {
         "id": "mobilelegends_91_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_91_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_91_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_91_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_91_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_91_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3532,31 +3532,31 @@ const games = {
       {
         "id": "leagueoflegends_92_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_92_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_92_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_92_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_92_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -3569,37 +3569,37 @@ const games = {
       {
         "id": "valorant_93_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_93_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_93_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_93_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_93_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_93_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3612,31 +3612,31 @@ const games = {
       {
         "id": "clashofclans_94_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_94_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_94_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_94_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_94_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3649,25 +3649,25 @@ const games = {
       {
         "id": "apexlegendsmobile_95_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_95_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_95_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_95_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3680,31 +3680,31 @@ const games = {
       {
         "id": "minecraft_96_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_96_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_96_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_96_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_96_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -3717,37 +3717,37 @@ const games = {
       {
         "id": "brawlstars_97_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_97_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_97_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_97_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_97_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_97_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3760,37 +3760,37 @@ const games = {
       {
         "id": "clashroyale_98_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_98_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_98_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_98_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_98_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_98_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3803,31 +3803,31 @@ const games = {
       {
         "id": "eafc24_99_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_99_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_99_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_99_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_99_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3840,37 +3840,37 @@ const games = {
       {
         "id": "tiktok_100_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_100_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_100_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_100_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_100_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_100_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -3883,31 +3883,31 @@ const games = {
       {
         "id": "steamwallet_101_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_101_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_101_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_101_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_101_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3920,25 +3920,25 @@ const games = {
       {
         "id": "playstationstore_102_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_102_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_102_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_102_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3951,25 +3951,25 @@ const games = {
       {
         "id": "xboxgiftcard_103_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_103_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_103_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_103_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -3982,19 +3982,19 @@ const games = {
       {
         "id": "nintendoeshop_104_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_104_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_104_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -4007,37 +4007,37 @@ const games = {
       {
         "id": "pubgmobile_105_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_105_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_105_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_105_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_105_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_105_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4050,37 +4050,37 @@ const games = {
       {
         "id": "freefire_106_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_106_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_106_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_106_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_106_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_106_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -4093,37 +4093,37 @@ const games = {
       {
         "id": "highrise_107_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_107_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_107_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_107_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_107_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_107_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4136,31 +4136,31 @@ const games = {
       {
         "id": "roblox_108_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_108_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_108_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_108_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_108_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4173,25 +4173,25 @@ const games = {
       {
         "id": "fortnite_109_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_109_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_109_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_109_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -4204,37 +4204,37 @@ const games = {
       {
         "id": "callofdutymobile_110_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_110_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_110_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_110_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_110_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_110_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4247,37 +4247,37 @@ const games = {
       {
         "id": "genshinimpact_111_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_111_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_111_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_111_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_111_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_111_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4290,37 +4290,37 @@ const games = {
       {
         "id": "mobilelegends_112_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_112_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_112_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_112_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_112_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_112_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4333,31 +4333,31 @@ const games = {
       {
         "id": "leagueoflegends_113_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_113_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_113_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_113_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_113_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -4370,37 +4370,37 @@ const games = {
       {
         "id": "valorant_114_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_114_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_114_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_114_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_114_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_114_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4413,31 +4413,31 @@ const games = {
       {
         "id": "clashofclans_115_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_115_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_115_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_115_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_115_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4450,25 +4450,25 @@ const games = {
       {
         "id": "apexlegendsmobile_116_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_116_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_116_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_116_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4481,31 +4481,31 @@ const games = {
       {
         "id": "minecraft_117_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_117_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_117_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_117_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_117_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -4518,37 +4518,37 @@ const games = {
       {
         "id": "brawlstars_118_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_118_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_118_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_118_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_118_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_118_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4561,37 +4561,37 @@ const games = {
       {
         "id": "clashroyale_119_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_119_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_119_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_119_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_119_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_119_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4604,31 +4604,31 @@ const games = {
       {
         "id": "eafc24_120_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_120_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_120_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_120_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_120_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4641,37 +4641,37 @@ const games = {
       {
         "id": "tiktok_121_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_121_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_121_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_121_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_121_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_121_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4684,31 +4684,31 @@ const games = {
       {
         "id": "steamwallet_122_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_122_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_122_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_122_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_122_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -4721,25 +4721,25 @@ const games = {
       {
         "id": "playstationstore_123_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_123_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_123_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_123_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -4752,25 +4752,25 @@ const games = {
       {
         "id": "xboxgiftcard_124_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_124_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_124_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_124_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -4783,19 +4783,19 @@ const games = {
       {
         "id": "nintendoeshop_125_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_125_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_125_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -4808,37 +4808,37 @@ const games = {
       {
         "id": "pubgmobile_126_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_126_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_126_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_126_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_126_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_126_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4851,37 +4851,37 @@ const games = {
       {
         "id": "freefire_127_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_127_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_127_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_127_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_127_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_127_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -4894,37 +4894,37 @@ const games = {
       {
         "id": "highrise_128_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_128_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_128_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_128_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_128_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_128_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4937,31 +4937,31 @@ const games = {
       {
         "id": "roblox_129_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_129_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_129_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_129_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_129_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -4974,25 +4974,25 @@ const games = {
       {
         "id": "fortnite_130_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_130_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_130_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_130_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -5005,37 +5005,37 @@ const games = {
       {
         "id": "callofdutymobile_131_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_131_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_131_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_131_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_131_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_131_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5048,37 +5048,37 @@ const games = {
       {
         "id": "genshinimpact_132_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_132_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_132_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_132_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_132_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_132_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5091,37 +5091,37 @@ const games = {
       {
         "id": "mobilelegends_133_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_133_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_133_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_133_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_133_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_133_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5134,31 +5134,31 @@ const games = {
       {
         "id": "leagueoflegends_134_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_134_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_134_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_134_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_134_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -5171,37 +5171,37 @@ const games = {
       {
         "id": "valorant_135_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_135_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_135_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_135_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_135_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_135_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5214,31 +5214,31 @@ const games = {
       {
         "id": "clashofclans_136_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_136_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_136_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_136_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_136_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5251,25 +5251,25 @@ const games = {
       {
         "id": "apexlegendsmobile_137_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_137_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_137_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_137_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5282,31 +5282,31 @@ const games = {
       {
         "id": "minecraft_138_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_138_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_138_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_138_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_138_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -5319,37 +5319,37 @@ const games = {
       {
         "id": "brawlstars_139_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_139_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_139_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_139_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_139_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_139_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5362,37 +5362,37 @@ const games = {
       {
         "id": "clashroyale_140_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_140_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_140_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_140_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_140_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_140_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5405,31 +5405,31 @@ const games = {
       {
         "id": "eafc24_141_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_141_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_141_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_141_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_141_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5442,37 +5442,37 @@ const games = {
       {
         "id": "tiktok_142_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_142_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_142_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_142_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_142_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_142_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5485,31 +5485,31 @@ const games = {
       {
         "id": "steamwallet_143_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_143_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_143_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_143_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_143_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -5522,25 +5522,25 @@ const games = {
       {
         "id": "playstationstore_144_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_144_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_144_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_144_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -5553,25 +5553,25 @@ const games = {
       {
         "id": "xboxgiftcard_145_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_145_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_145_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_145_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -5584,19 +5584,19 @@ const games = {
       {
         "id": "nintendoeshop_146_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_146_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_146_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -5609,37 +5609,37 @@ const games = {
       {
         "id": "pubgmobile_147_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_147_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_147_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_147_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_147_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_147_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5652,37 +5652,37 @@ const games = {
       {
         "id": "freefire_148_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_148_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_148_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_148_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_148_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_148_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -5695,37 +5695,37 @@ const games = {
       {
         "id": "highrise_149_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_149_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_149_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_149_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_149_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_149_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5738,31 +5738,31 @@ const games = {
       {
         "id": "roblox_150_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_150_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_150_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_150_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_150_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5775,25 +5775,25 @@ const games = {
       {
         "id": "fortnite_151_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_151_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_151_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_151_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -5806,37 +5806,37 @@ const games = {
       {
         "id": "callofdutymobile_152_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_152_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_152_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_152_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_152_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_152_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5849,37 +5849,37 @@ const games = {
       {
         "id": "genshinimpact_153_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_153_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_153_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_153_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_153_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_153_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5892,37 +5892,37 @@ const games = {
       {
         "id": "mobilelegends_154_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_154_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_154_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_154_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_154_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_154_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -5935,31 +5935,31 @@ const games = {
       {
         "id": "leagueoflegends_155_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_155_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_155_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_155_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_155_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -5972,37 +5972,37 @@ const games = {
       {
         "id": "valorant_156_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_156_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_156_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_156_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_156_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_156_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6015,31 +6015,31 @@ const games = {
       {
         "id": "clashofclans_157_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_157_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_157_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_157_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_157_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6052,25 +6052,25 @@ const games = {
       {
         "id": "apexlegendsmobile_158_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_158_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_158_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_158_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6083,31 +6083,31 @@ const games = {
       {
         "id": "minecraft_159_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_159_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_159_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_159_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_159_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -6120,37 +6120,37 @@ const games = {
       {
         "id": "brawlstars_160_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_160_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_160_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_160_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_160_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_160_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6163,37 +6163,37 @@ const games = {
       {
         "id": "clashroyale_161_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_161_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_161_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_161_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_161_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_161_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6206,31 +6206,31 @@ const games = {
       {
         "id": "eafc24_162_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_162_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_162_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_162_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_162_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6243,37 +6243,37 @@ const games = {
       {
         "id": "tiktok_163_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_163_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_163_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_163_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_163_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_163_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6286,31 +6286,31 @@ const games = {
       {
         "id": "steamwallet_164_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_164_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_164_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_164_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_164_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -6323,25 +6323,25 @@ const games = {
       {
         "id": "playstationstore_165_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_165_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_165_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_165_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -6354,25 +6354,25 @@ const games = {
       {
         "id": "xboxgiftcard_166_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_166_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_166_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_166_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -6385,19 +6385,19 @@ const games = {
       {
         "id": "nintendoeshop_167_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_167_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_167_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -6410,37 +6410,37 @@ const games = {
       {
         "id": "pubgmobile_168_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_168_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_168_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_168_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_168_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_168_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6453,37 +6453,37 @@ const games = {
       {
         "id": "freefire_169_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_169_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_169_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_169_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_169_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_169_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -6496,37 +6496,37 @@ const games = {
       {
         "id": "highrise_170_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_170_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_170_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_170_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_170_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_170_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6539,31 +6539,31 @@ const games = {
       {
         "id": "roblox_171_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_171_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_171_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_171_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_171_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6576,25 +6576,25 @@ const games = {
       {
         "id": "fortnite_172_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_172_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_172_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_172_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -6607,37 +6607,37 @@ const games = {
       {
         "id": "callofdutymobile_173_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_173_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_173_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_173_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_173_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_173_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6650,37 +6650,37 @@ const games = {
       {
         "id": "genshinimpact_174_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_174_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_174_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_174_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_174_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_174_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6693,37 +6693,37 @@ const games = {
       {
         "id": "mobilelegends_175_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_175_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_175_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_175_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_175_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_175_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6736,31 +6736,31 @@ const games = {
       {
         "id": "leagueoflegends_176_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_176_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_176_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_176_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_176_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -6773,37 +6773,37 @@ const games = {
       {
         "id": "valorant_177_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_177_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_177_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_177_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_177_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_177_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6816,31 +6816,31 @@ const games = {
       {
         "id": "clashofclans_178_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_178_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_178_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_178_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_178_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6853,25 +6853,25 @@ const games = {
       {
         "id": "apexlegendsmobile_179_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_179_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_179_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_179_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6884,31 +6884,31 @@ const games = {
       {
         "id": "minecraft_180_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_180_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_180_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_180_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_180_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -6921,37 +6921,37 @@ const games = {
       {
         "id": "brawlstars_181_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_181_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_181_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_181_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_181_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_181_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -6964,37 +6964,37 @@ const games = {
       {
         "id": "clashroyale_182_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_182_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_182_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_182_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_182_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_182_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7007,31 +7007,31 @@ const games = {
       {
         "id": "eafc24_183_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_183_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_183_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_183_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_183_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7044,37 +7044,37 @@ const games = {
       {
         "id": "tiktok_184_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_184_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_184_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_184_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_184_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_184_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7087,31 +7087,31 @@ const games = {
       {
         "id": "steamwallet_185_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_185_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_185_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_185_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_185_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7124,25 +7124,25 @@ const games = {
       {
         "id": "playstationstore_186_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_186_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_186_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_186_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7155,25 +7155,25 @@ const games = {
       {
         "id": "xboxgiftcard_187_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_187_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_187_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_187_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7186,19 +7186,19 @@ const games = {
       {
         "id": "nintendoeshop_188_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_188_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_188_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -7211,37 +7211,37 @@ const games = {
       {
         "id": "pubgmobile_189_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_189_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_189_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_189_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_189_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_189_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7254,37 +7254,37 @@ const games = {
       {
         "id": "freefire_190_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_190_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_190_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_190_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_190_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_190_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -7297,37 +7297,37 @@ const games = {
       {
         "id": "highrise_191_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_191_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_191_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_191_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_191_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_191_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7340,31 +7340,31 @@ const games = {
       {
         "id": "roblox_192_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_192_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_192_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_192_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_192_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7377,25 +7377,25 @@ const games = {
       {
         "id": "fortnite_193_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_193_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_193_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_193_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -7408,37 +7408,37 @@ const games = {
       {
         "id": "callofdutymobile_194_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_194_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_194_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_194_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_194_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_194_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7451,37 +7451,37 @@ const games = {
       {
         "id": "genshinimpact_195_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_195_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_195_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_195_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_195_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_195_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7494,37 +7494,37 @@ const games = {
       {
         "id": "mobilelegends_196_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_196_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_196_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_196_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_196_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_196_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7537,31 +7537,31 @@ const games = {
       {
         "id": "leagueoflegends_197_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_197_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_197_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_197_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_197_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -7574,37 +7574,37 @@ const games = {
       {
         "id": "valorant_198_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_198_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_198_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_198_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_198_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_198_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7617,31 +7617,31 @@ const games = {
       {
         "id": "clashofclans_199_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_199_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_199_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_199_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_199_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7654,25 +7654,25 @@ const games = {
       {
         "id": "apexlegendsmobile_200_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_200_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_200_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_200_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7685,31 +7685,31 @@ const games = {
       {
         "id": "minecraft_201_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_201_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_201_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_201_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_201_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -7722,37 +7722,37 @@ const games = {
       {
         "id": "brawlstars_202_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_202_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_202_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_202_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_202_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_202_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7765,37 +7765,37 @@ const games = {
       {
         "id": "clashroyale_203_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_203_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_203_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_203_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_203_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_203_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7808,31 +7808,31 @@ const games = {
       {
         "id": "eafc24_204_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_204_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_204_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_204_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_204_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7845,37 +7845,37 @@ const games = {
       {
         "id": "tiktok_205_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_205_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_205_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_205_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_205_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_205_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -7888,31 +7888,31 @@ const games = {
       {
         "id": "steamwallet_206_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_206_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_206_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_206_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_206_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7925,25 +7925,25 @@ const games = {
       {
         "id": "playstationstore_207_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_207_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_207_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_207_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7956,25 +7956,25 @@ const games = {
       {
         "id": "xboxgiftcard_208_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_208_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_208_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_208_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -7987,19 +7987,19 @@ const games = {
       {
         "id": "nintendoeshop_209_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_209_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_209_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -8012,37 +8012,37 @@ const games = {
       {
         "id": "pubgmobile_210_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_210_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_210_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_210_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_210_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_210_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8055,37 +8055,37 @@ const games = {
       {
         "id": "freefire_211_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_211_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_211_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_211_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_211_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_211_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -8098,37 +8098,37 @@ const games = {
       {
         "id": "highrise_212_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_212_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_212_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_212_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_212_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_212_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8141,31 +8141,31 @@ const games = {
       {
         "id": "roblox_213_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_213_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_213_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_213_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_213_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8178,25 +8178,25 @@ const games = {
       {
         "id": "fortnite_214_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_214_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_214_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_214_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -8209,37 +8209,37 @@ const games = {
       {
         "id": "callofdutymobile_215_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_215_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_215_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_215_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_215_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_215_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8252,37 +8252,37 @@ const games = {
       {
         "id": "genshinimpact_216_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_216_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_216_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_216_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_216_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_216_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8295,37 +8295,37 @@ const games = {
       {
         "id": "mobilelegends_217_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_217_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_217_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_217_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_217_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_217_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8338,31 +8338,31 @@ const games = {
       {
         "id": "leagueoflegends_218_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_218_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_218_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_218_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_218_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -8375,37 +8375,37 @@ const games = {
       {
         "id": "valorant_219_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_219_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_219_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_219_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_219_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_219_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8418,31 +8418,31 @@ const games = {
       {
         "id": "clashofclans_220_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_220_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_220_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_220_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_220_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8455,25 +8455,25 @@ const games = {
       {
         "id": "apexlegendsmobile_221_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_221_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_221_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_221_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8486,31 +8486,31 @@ const games = {
       {
         "id": "minecraft_222_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_222_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_222_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_222_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_222_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -8523,37 +8523,37 @@ const games = {
       {
         "id": "brawlstars_223_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_223_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_223_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_223_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_223_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_223_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8566,37 +8566,37 @@ const games = {
       {
         "id": "clashroyale_224_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_224_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_224_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_224_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_224_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_224_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8609,31 +8609,31 @@ const games = {
       {
         "id": "eafc24_225_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_225_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_225_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_225_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_225_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8646,37 +8646,37 @@ const games = {
       {
         "id": "tiktok_226_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_226_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_226_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_226_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_226_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_226_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8689,31 +8689,31 @@ const games = {
       {
         "id": "steamwallet_227_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_227_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_227_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_227_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_227_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -8726,25 +8726,25 @@ const games = {
       {
         "id": "playstationstore_228_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_228_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_228_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_228_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -8757,25 +8757,25 @@ const games = {
       {
         "id": "xboxgiftcard_229_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_229_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_229_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_229_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -8788,19 +8788,19 @@ const games = {
       {
         "id": "nintendoeshop_230_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_230_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_230_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -8813,37 +8813,37 @@ const games = {
       {
         "id": "pubgmobile_231_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_231_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_231_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_231_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_231_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_231_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8856,37 +8856,37 @@ const games = {
       {
         "id": "freefire_232_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_232_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_232_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_232_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_232_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_232_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -8899,37 +8899,37 @@ const games = {
       {
         "id": "highrise_233_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_233_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_233_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_233_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_233_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_233_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8942,31 +8942,31 @@ const games = {
       {
         "id": "roblox_234_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_234_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_234_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_234_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_234_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -8979,25 +8979,25 @@ const games = {
       {
         "id": "fortnite_235_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_235_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_235_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_235_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -9010,37 +9010,37 @@ const games = {
       {
         "id": "callofdutymobile_236_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_236_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_236_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_236_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_236_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_236_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9053,37 +9053,37 @@ const games = {
       {
         "id": "genshinimpact_237_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_237_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_237_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_237_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_237_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_237_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9096,37 +9096,37 @@ const games = {
       {
         "id": "mobilelegends_238_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_238_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_238_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_238_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_238_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_238_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9139,31 +9139,31 @@ const games = {
       {
         "id": "leagueoflegends_239_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_239_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_239_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_239_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_239_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -9176,37 +9176,37 @@ const games = {
       {
         "id": "valorant_240_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_240_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_240_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_240_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_240_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_240_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9219,31 +9219,31 @@ const games = {
       {
         "id": "clashofclans_241_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_241_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_241_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_241_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_241_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9256,25 +9256,25 @@ const games = {
       {
         "id": "apexlegendsmobile_242_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_242_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_242_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_242_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9287,31 +9287,31 @@ const games = {
       {
         "id": "minecraft_243_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_243_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_243_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_243_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_243_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -9324,37 +9324,37 @@ const games = {
       {
         "id": "brawlstars_244_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_244_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_244_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_244_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_244_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_244_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9367,37 +9367,37 @@ const games = {
       {
         "id": "clashroyale_245_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_245_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_245_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_245_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_245_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_245_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9410,31 +9410,31 @@ const games = {
       {
         "id": "eafc24_246_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_246_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_246_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_246_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_246_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9447,37 +9447,37 @@ const games = {
       {
         "id": "tiktok_247_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_247_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_247_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_247_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_247_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_247_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9490,31 +9490,31 @@ const games = {
       {
         "id": "steamwallet_248_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_248_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_248_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_248_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_248_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -9527,25 +9527,25 @@ const games = {
       {
         "id": "playstationstore_249_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_249_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_249_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_249_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -9558,25 +9558,25 @@ const games = {
       {
         "id": "xboxgiftcard_250_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_250_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_250_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_250_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -9589,19 +9589,19 @@ const games = {
       {
         "id": "nintendoeshop_251_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_251_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_251_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -9614,37 +9614,37 @@ const games = {
       {
         "id": "pubgmobile_252_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_252_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_252_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_252_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_252_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_252_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9657,37 +9657,37 @@ const games = {
       {
         "id": "freefire_253_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_253_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_253_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_253_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_253_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_253_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -9700,37 +9700,37 @@ const games = {
       {
         "id": "highrise_254_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_254_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_254_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_254_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_254_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_254_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9743,31 +9743,31 @@ const games = {
       {
         "id": "roblox_255_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_255_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_255_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_255_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_255_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9780,25 +9780,25 @@ const games = {
       {
         "id": "fortnite_256_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_256_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_256_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_256_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -9811,37 +9811,37 @@ const games = {
       {
         "id": "callofdutymobile_257_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_257_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_257_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_257_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_257_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_257_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9854,37 +9854,37 @@ const games = {
       {
         "id": "genshinimpact_258_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_258_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_258_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_258_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_258_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_258_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9897,37 +9897,37 @@ const games = {
       {
         "id": "mobilelegends_259_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_259_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_259_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_259_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_259_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_259_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -9940,31 +9940,31 @@ const games = {
       {
         "id": "leagueoflegends_260_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_260_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_260_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_260_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_260_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -9977,37 +9977,37 @@ const games = {
       {
         "id": "valorant_261_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_261_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_261_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_261_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_261_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_261_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10020,31 +10020,31 @@ const games = {
       {
         "id": "clashofclans_262_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_262_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_262_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_262_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_262_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10057,25 +10057,25 @@ const games = {
       {
         "id": "apexlegendsmobile_263_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_263_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_263_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_263_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10088,31 +10088,31 @@ const games = {
       {
         "id": "minecraft_264_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_264_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_264_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_264_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_264_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -10125,37 +10125,37 @@ const games = {
       {
         "id": "brawlstars_265_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_265_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_265_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_265_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_265_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_265_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10168,37 +10168,37 @@ const games = {
       {
         "id": "clashroyale_266_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_266_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_266_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_266_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_266_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_266_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10211,31 +10211,31 @@ const games = {
       {
         "id": "eafc24_267_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_267_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_267_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_267_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_267_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10248,37 +10248,37 @@ const games = {
       {
         "id": "tiktok_268_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_268_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_268_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_268_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_268_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_268_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10291,31 +10291,31 @@ const games = {
       {
         "id": "steamwallet_269_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_269_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_269_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_269_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_269_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -10328,25 +10328,25 @@ const games = {
       {
         "id": "playstationstore_270_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_270_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_270_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_270_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -10359,25 +10359,25 @@ const games = {
       {
         "id": "xboxgiftcard_271_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_271_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_271_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_271_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -10390,19 +10390,19 @@ const games = {
       {
         "id": "nintendoeshop_272_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_272_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_272_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -10415,37 +10415,37 @@ const games = {
       {
         "id": "pubgmobile_273_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_273_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_273_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_273_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_273_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_273_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10458,37 +10458,37 @@ const games = {
       {
         "id": "freefire_274_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_274_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_274_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_274_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_274_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_274_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -10501,37 +10501,37 @@ const games = {
       {
         "id": "highrise_275_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_275_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_275_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_275_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_275_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_275_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10544,31 +10544,31 @@ const games = {
       {
         "id": "roblox_276_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_276_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_276_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_276_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_276_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10581,25 +10581,25 @@ const games = {
       {
         "id": "fortnite_277_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_277_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_277_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_277_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -10612,37 +10612,37 @@ const games = {
       {
         "id": "callofdutymobile_278_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_278_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_278_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_278_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_278_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_278_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10655,37 +10655,37 @@ const games = {
       {
         "id": "genshinimpact_279_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_279_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_279_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_279_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_279_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_279_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10698,37 +10698,37 @@ const games = {
       {
         "id": "mobilelegends_280_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_280_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_280_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_280_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_280_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_280_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10741,31 +10741,31 @@ const games = {
       {
         "id": "leagueoflegends_281_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_281_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_281_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_281_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_281_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -10778,37 +10778,37 @@ const games = {
       {
         "id": "valorant_282_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_282_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_282_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_282_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_282_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_282_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10821,31 +10821,31 @@ const games = {
       {
         "id": "clashofclans_283_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_283_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_283_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_283_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_283_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10858,25 +10858,25 @@ const games = {
       {
         "id": "apexlegendsmobile_284_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_284_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_284_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_284_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10889,31 +10889,31 @@ const games = {
       {
         "id": "minecraft_285_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_285_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_285_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_285_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_285_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -10926,37 +10926,37 @@ const games = {
       {
         "id": "brawlstars_286_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_286_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_286_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_286_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_286_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_286_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -10969,37 +10969,37 @@ const games = {
       {
         "id": "clashroyale_287_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_287_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_287_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_287_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_287_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_287_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11012,31 +11012,31 @@ const games = {
       {
         "id": "eafc24_288_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_288_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_288_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_288_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_288_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11049,37 +11049,37 @@ const games = {
       {
         "id": "tiktok_289_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_289_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_289_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_289_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_289_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_289_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11092,31 +11092,31 @@ const games = {
       {
         "id": "steamwallet_290_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_290_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_290_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_290_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_290_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11129,25 +11129,25 @@ const games = {
       {
         "id": "playstationstore_291_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_291_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_291_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_291_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11160,25 +11160,25 @@ const games = {
       {
         "id": "xboxgiftcard_292_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_292_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_292_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_292_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11191,19 +11191,19 @@ const games = {
       {
         "id": "nintendoeshop_293_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_293_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_293_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -11216,37 +11216,37 @@ const games = {
       {
         "id": "pubgmobile_294_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_294_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_294_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_294_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_294_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_294_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11259,37 +11259,37 @@ const games = {
       {
         "id": "freefire_295_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_295_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_295_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_295_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_295_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_295_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -11302,37 +11302,37 @@ const games = {
       {
         "id": "highrise_296_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_296_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_296_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_296_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_296_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_296_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11345,31 +11345,31 @@ const games = {
       {
         "id": "roblox_297_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_297_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_297_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_297_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_297_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11382,25 +11382,25 @@ const games = {
       {
         "id": "fortnite_298_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_298_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_298_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_298_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -11413,37 +11413,37 @@ const games = {
       {
         "id": "callofdutymobile_299_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_299_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_299_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_299_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_299_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_299_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11456,37 +11456,37 @@ const games = {
       {
         "id": "genshinimpact_300_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_300_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_300_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_300_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_300_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_300_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11499,37 +11499,37 @@ const games = {
       {
         "id": "mobilelegends_301_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_301_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_301_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_301_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_301_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_301_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11542,31 +11542,31 @@ const games = {
       {
         "id": "leagueoflegends_302_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_302_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_302_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_302_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_302_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -11579,37 +11579,37 @@ const games = {
       {
         "id": "valorant_303_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_303_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_303_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_303_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_303_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_303_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11622,31 +11622,31 @@ const games = {
       {
         "id": "clashofclans_304_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_304_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_304_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_304_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_304_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11659,25 +11659,25 @@ const games = {
       {
         "id": "apexlegendsmobile_305_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_305_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_305_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_305_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11690,31 +11690,31 @@ const games = {
       {
         "id": "minecraft_306_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_306_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_306_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_306_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_306_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -11727,37 +11727,37 @@ const games = {
       {
         "id": "brawlstars_307_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_307_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_307_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_307_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_307_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_307_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11770,37 +11770,37 @@ const games = {
       {
         "id": "clashroyale_308_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_308_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_308_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_308_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_308_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_308_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11813,31 +11813,31 @@ const games = {
       {
         "id": "eafc24_309_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_309_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_309_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_309_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_309_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11850,37 +11850,37 @@ const games = {
       {
         "id": "tiktok_310_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_310_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_310_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_310_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_310_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_310_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -11893,31 +11893,31 @@ const games = {
       {
         "id": "steamwallet_311_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_311_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_311_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_311_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_311_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11930,25 +11930,25 @@ const games = {
       {
         "id": "playstationstore_312_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_312_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_312_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_312_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11961,25 +11961,25 @@ const games = {
       {
         "id": "xboxgiftcard_313_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_313_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_313_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_313_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -11992,19 +11992,19 @@ const games = {
       {
         "id": "nintendoeshop_314_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_314_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_314_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -12017,37 +12017,37 @@ const games = {
       {
         "id": "pubgmobile_315_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_315_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_315_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_315_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_315_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_315_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12060,37 +12060,37 @@ const games = {
       {
         "id": "freefire_316_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_316_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_316_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_316_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_316_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_316_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -12103,37 +12103,37 @@ const games = {
       {
         "id": "highrise_317_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_317_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_317_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_317_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_317_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_317_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12146,31 +12146,31 @@ const games = {
       {
         "id": "roblox_318_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_318_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_318_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_318_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_318_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12183,25 +12183,25 @@ const games = {
       {
         "id": "fortnite_319_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_319_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_319_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_319_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -12214,37 +12214,37 @@ const games = {
       {
         "id": "callofdutymobile_320_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_320_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_320_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_320_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_320_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_320_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12257,37 +12257,37 @@ const games = {
       {
         "id": "genshinimpact_321_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_321_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_321_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_321_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_321_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_321_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12300,37 +12300,37 @@ const games = {
       {
         "id": "mobilelegends_322_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_322_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_322_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_322_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_322_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_322_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12343,31 +12343,31 @@ const games = {
       {
         "id": "leagueoflegends_323_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_323_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_323_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_323_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_323_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -12380,37 +12380,37 @@ const games = {
       {
         "id": "valorant_324_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_324_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_324_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_324_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_324_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_324_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12423,31 +12423,31 @@ const games = {
       {
         "id": "clashofclans_325_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_325_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_325_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_325_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_325_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12460,25 +12460,25 @@ const games = {
       {
         "id": "apexlegendsmobile_326_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_326_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_326_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_326_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12491,31 +12491,31 @@ const games = {
       {
         "id": "minecraft_327_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_327_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_327_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_327_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_327_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -12528,37 +12528,37 @@ const games = {
       {
         "id": "brawlstars_328_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_328_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_328_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_328_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_328_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_328_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12571,37 +12571,37 @@ const games = {
       {
         "id": "clashroyale_329_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_329_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_329_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_329_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_329_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_329_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12614,31 +12614,31 @@ const games = {
       {
         "id": "eafc24_330_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_330_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_330_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_330_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_330_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12651,37 +12651,37 @@ const games = {
       {
         "id": "tiktok_331_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_331_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_331_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_331_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_331_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_331_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12694,31 +12694,31 @@ const games = {
       {
         "id": "steamwallet_332_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_332_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_332_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_332_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_332_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -12731,25 +12731,25 @@ const games = {
       {
         "id": "playstationstore_333_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_333_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_333_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_333_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -12762,25 +12762,25 @@ const games = {
       {
         "id": "xboxgiftcard_334_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_334_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_334_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_334_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -12793,19 +12793,19 @@ const games = {
       {
         "id": "nintendoeshop_335_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_335_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_335_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -12818,37 +12818,37 @@ const games = {
       {
         "id": "pubgmobile_336_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_336_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_336_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_336_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_336_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_336_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12861,37 +12861,37 @@ const games = {
       {
         "id": "freefire_337_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_337_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_337_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_337_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_337_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_337_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -12904,37 +12904,37 @@ const games = {
       {
         "id": "highrise_338_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_338_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_338_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_338_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_338_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_338_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12947,31 +12947,31 @@ const games = {
       {
         "id": "roblox_339_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_339_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_339_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_339_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_339_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -12984,25 +12984,25 @@ const games = {
       {
         "id": "fortnite_340_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_340_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_340_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_340_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -13015,37 +13015,37 @@ const games = {
       {
         "id": "callofdutymobile_341_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_341_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_341_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_341_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_341_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_341_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13058,37 +13058,37 @@ const games = {
       {
         "id": "genshinimpact_342_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_342_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_342_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_342_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_342_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_342_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13101,37 +13101,37 @@ const games = {
       {
         "id": "mobilelegends_343_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_343_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_343_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_343_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_343_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_343_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13144,31 +13144,31 @@ const games = {
       {
         "id": "leagueoflegends_344_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_344_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_344_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_344_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_344_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -13181,37 +13181,37 @@ const games = {
       {
         "id": "valorant_345_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_345_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_345_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_345_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_345_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_345_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13224,31 +13224,31 @@ const games = {
       {
         "id": "clashofclans_346_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_346_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_346_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_346_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_346_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13261,25 +13261,25 @@ const games = {
       {
         "id": "apexlegendsmobile_347_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_347_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_347_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_347_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13292,31 +13292,31 @@ const games = {
       {
         "id": "minecraft_348_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_348_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_348_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_348_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_348_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -13329,37 +13329,37 @@ const games = {
       {
         "id": "brawlstars_349_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_349_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_349_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_349_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_349_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_349_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13372,37 +13372,37 @@ const games = {
       {
         "id": "clashroyale_350_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_350_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_350_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_350_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_350_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_350_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13415,31 +13415,31 @@ const games = {
       {
         "id": "eafc24_351_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_351_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_351_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_351_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_351_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13452,37 +13452,37 @@ const games = {
       {
         "id": "tiktok_352_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_352_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_352_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_352_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_352_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_352_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13495,31 +13495,31 @@ const games = {
       {
         "id": "steamwallet_353_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_353_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_353_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_353_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_353_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -13532,25 +13532,25 @@ const games = {
       {
         "id": "playstationstore_354_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_354_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_354_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_354_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -13563,25 +13563,25 @@ const games = {
       {
         "id": "xboxgiftcard_355_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_355_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_355_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_355_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -13594,19 +13594,19 @@ const games = {
       {
         "id": "nintendoeshop_356_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_356_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_356_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -13619,37 +13619,37 @@ const games = {
       {
         "id": "pubgmobile_357_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_357_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_357_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_357_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_357_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_357_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13662,37 +13662,37 @@ const games = {
       {
         "id": "freefire_358_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_358_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_358_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_358_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_358_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_358_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -13705,37 +13705,37 @@ const games = {
       {
         "id": "highrise_359_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_359_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_359_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_359_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_359_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_359_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13748,31 +13748,31 @@ const games = {
       {
         "id": "roblox_360_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_360_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_360_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_360_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_360_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13785,25 +13785,25 @@ const games = {
       {
         "id": "fortnite_361_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_361_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_361_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_361_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -13816,37 +13816,37 @@ const games = {
       {
         "id": "callofdutymobile_362_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_362_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_362_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_362_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_362_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_362_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13859,37 +13859,37 @@ const games = {
       {
         "id": "genshinimpact_363_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_363_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_363_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_363_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_363_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_363_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13902,37 +13902,37 @@ const games = {
       {
         "id": "mobilelegends_364_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_364_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_364_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_364_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_364_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_364_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -13945,31 +13945,31 @@ const games = {
       {
         "id": "leagueoflegends_365_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_365_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_365_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_365_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_365_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -13982,37 +13982,37 @@ const games = {
       {
         "id": "valorant_366_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_366_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_366_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_366_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_366_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_366_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14025,31 +14025,31 @@ const games = {
       {
         "id": "clashofclans_367_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_367_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_367_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_367_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_367_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14062,25 +14062,25 @@ const games = {
       {
         "id": "apexlegendsmobile_368_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_368_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_368_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_368_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14093,31 +14093,31 @@ const games = {
       {
         "id": "minecraft_369_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_369_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_369_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_369_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_369_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -14130,37 +14130,37 @@ const games = {
       {
         "id": "brawlstars_370_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_370_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_370_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_370_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_370_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_370_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14173,37 +14173,37 @@ const games = {
       {
         "id": "clashroyale_371_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_371_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_371_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_371_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_371_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_371_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14216,31 +14216,31 @@ const games = {
       {
         "id": "eafc24_372_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_372_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_372_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_372_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_372_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14253,37 +14253,37 @@ const games = {
       {
         "id": "tiktok_373_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_373_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_373_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_373_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_373_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_373_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14296,31 +14296,31 @@ const games = {
       {
         "id": "steamwallet_374_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_374_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_374_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_374_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_374_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -14333,25 +14333,25 @@ const games = {
       {
         "id": "playstationstore_375_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_375_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_375_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_375_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -14364,25 +14364,25 @@ const games = {
       {
         "id": "xboxgiftcard_376_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_376_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_376_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_376_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -14395,19 +14395,19 @@ const games = {
       {
         "id": "nintendoeshop_377_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_377_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_377_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -14420,37 +14420,37 @@ const games = {
       {
         "id": "pubgmobile_378_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_378_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_378_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_378_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_378_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_378_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14463,37 +14463,37 @@ const games = {
       {
         "id": "freefire_379_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_379_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_379_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_379_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_379_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_379_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -14506,37 +14506,37 @@ const games = {
       {
         "id": "highrise_380_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_380_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_380_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_380_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_380_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_380_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14549,31 +14549,31 @@ const games = {
       {
         "id": "roblox_381_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_381_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_381_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_381_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_381_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14586,25 +14586,25 @@ const games = {
       {
         "id": "fortnite_382_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_382_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_382_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_382_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -14617,37 +14617,37 @@ const games = {
       {
         "id": "callofdutymobile_383_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_383_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_383_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_383_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_383_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_383_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14660,37 +14660,37 @@ const games = {
       {
         "id": "genshinimpact_384_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_384_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_384_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_384_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_384_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_384_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14703,37 +14703,37 @@ const games = {
       {
         "id": "mobilelegends_385_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_385_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_385_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_385_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_385_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_385_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14746,31 +14746,31 @@ const games = {
       {
         "id": "leagueoflegends_386_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_386_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_386_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_386_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_386_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -14783,37 +14783,37 @@ const games = {
       {
         "id": "valorant_387_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_387_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_387_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_387_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_387_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_387_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14826,31 +14826,31 @@ const games = {
       {
         "id": "clashofclans_388_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_388_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_388_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_388_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_388_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14863,25 +14863,25 @@ const games = {
       {
         "id": "apexlegendsmobile_389_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_389_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_389_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_389_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14894,31 +14894,31 @@ const games = {
       {
         "id": "minecraft_390_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_390_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_390_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_390_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_390_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -14931,37 +14931,37 @@ const games = {
       {
         "id": "brawlstars_391_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_391_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_391_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_391_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_391_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_391_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -14974,37 +14974,37 @@ const games = {
       {
         "id": "clashroyale_392_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_392_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_392_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_392_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_392_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_392_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15017,31 +15017,31 @@ const games = {
       {
         "id": "eafc24_393_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_393_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_393_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_393_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_393_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15054,37 +15054,37 @@ const games = {
       {
         "id": "tiktok_394_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_394_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_394_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_394_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_394_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_394_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15097,31 +15097,31 @@ const games = {
       {
         "id": "steamwallet_395_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_395_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_395_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_395_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_395_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15134,25 +15134,25 @@ const games = {
       {
         "id": "playstationstore_396_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_396_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_396_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_396_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15165,25 +15165,25 @@ const games = {
       {
         "id": "xboxgiftcard_397_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_397_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_397_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_397_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15196,19 +15196,19 @@ const games = {
       {
         "id": "nintendoeshop_398_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_398_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_398_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -15221,37 +15221,37 @@ const games = {
       {
         "id": "pubgmobile_399_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_399_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_399_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_399_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_399_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_399_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15264,37 +15264,37 @@ const games = {
       {
         "id": "freefire_400_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_400_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_400_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_400_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_400_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_400_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -15307,37 +15307,37 @@ const games = {
       {
         "id": "highrise_401_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_401_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_401_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_401_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_401_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_401_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15350,31 +15350,31 @@ const games = {
       {
         "id": "roblox_402_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_402_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_402_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_402_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_402_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15387,25 +15387,25 @@ const games = {
       {
         "id": "fortnite_403_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_403_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_403_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_403_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -15418,37 +15418,37 @@ const games = {
       {
         "id": "callofdutymobile_404_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_404_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_404_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_404_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_404_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_404_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15461,37 +15461,37 @@ const games = {
       {
         "id": "genshinimpact_405_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_405_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_405_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_405_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_405_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_405_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15504,37 +15504,37 @@ const games = {
       {
         "id": "mobilelegends_406_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_406_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_406_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_406_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_406_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_406_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15547,31 +15547,31 @@ const games = {
       {
         "id": "leagueoflegends_407_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_407_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_407_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_407_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_407_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -15584,37 +15584,37 @@ const games = {
       {
         "id": "valorant_408_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_408_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_408_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_408_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_408_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_408_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15627,31 +15627,31 @@ const games = {
       {
         "id": "clashofclans_409_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_409_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_409_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_409_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_409_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15664,25 +15664,25 @@ const games = {
       {
         "id": "apexlegendsmobile_410_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_410_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_410_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_410_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15695,31 +15695,31 @@ const games = {
       {
         "id": "minecraft_411_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_411_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_411_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_411_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_411_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -15732,37 +15732,37 @@ const games = {
       {
         "id": "brawlstars_412_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_412_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_412_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_412_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_412_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_412_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15775,37 +15775,37 @@ const games = {
       {
         "id": "clashroyale_413_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_413_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_413_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_413_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_413_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_413_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15818,31 +15818,31 @@ const games = {
       {
         "id": "eafc24_414_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_414_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_414_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_414_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_414_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15855,37 +15855,37 @@ const games = {
       {
         "id": "tiktok_415_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_415_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_415_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_415_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_415_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_415_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -15898,31 +15898,31 @@ const games = {
       {
         "id": "steamwallet_416_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_416_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_416_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_416_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_416_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15935,25 +15935,25 @@ const games = {
       {
         "id": "playstationstore_417_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_417_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_417_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_417_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15966,25 +15966,25 @@ const games = {
       {
         "id": "xboxgiftcard_418_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_418_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_418_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_418_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -15997,19 +15997,19 @@ const games = {
       {
         "id": "nintendoeshop_419_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_419_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_419_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -16022,37 +16022,37 @@ const games = {
       {
         "id": "pubgmobile_420_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_420_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_420_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_420_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_420_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_420_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16065,37 +16065,37 @@ const games = {
       {
         "id": "freefire_421_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_421_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_421_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_421_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_421_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_421_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -16108,37 +16108,37 @@ const games = {
       {
         "id": "highrise_422_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_422_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_422_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_422_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_422_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_422_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16151,31 +16151,31 @@ const games = {
       {
         "id": "roblox_423_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_423_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_423_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_423_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_423_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16188,25 +16188,25 @@ const games = {
       {
         "id": "fortnite_424_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_424_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_424_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_424_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -16219,37 +16219,37 @@ const games = {
       {
         "id": "callofdutymobile_425_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_425_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_425_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_425_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_425_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_425_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16262,37 +16262,37 @@ const games = {
       {
         "id": "genshinimpact_426_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_426_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_426_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_426_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_426_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_426_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16305,37 +16305,37 @@ const games = {
       {
         "id": "mobilelegends_427_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_427_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_427_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_427_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_427_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_427_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16348,31 +16348,31 @@ const games = {
       {
         "id": "leagueoflegends_428_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_428_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_428_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_428_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_428_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -16385,37 +16385,37 @@ const games = {
       {
         "id": "valorant_429_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_429_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_429_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_429_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_429_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_429_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16428,31 +16428,31 @@ const games = {
       {
         "id": "clashofclans_430_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_430_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_430_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_430_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_430_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16465,25 +16465,25 @@ const games = {
       {
         "id": "apexlegendsmobile_431_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_431_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_431_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_431_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16496,31 +16496,31 @@ const games = {
       {
         "id": "minecraft_432_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_432_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_432_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_432_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_432_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -16533,37 +16533,37 @@ const games = {
       {
         "id": "brawlstars_433_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_433_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_433_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_433_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_433_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_433_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16576,37 +16576,37 @@ const games = {
       {
         "id": "clashroyale_434_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_434_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_434_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_434_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_434_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_434_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16619,31 +16619,31 @@ const games = {
       {
         "id": "eafc24_435_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_435_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_435_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_435_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_435_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16656,37 +16656,37 @@ const games = {
       {
         "id": "tiktok_436_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_436_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_436_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_436_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_436_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_436_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16699,31 +16699,31 @@ const games = {
       {
         "id": "steamwallet_437_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_437_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_437_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_437_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_437_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -16736,25 +16736,25 @@ const games = {
       {
         "id": "playstationstore_438_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_438_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_438_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_438_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -16767,25 +16767,25 @@ const games = {
       {
         "id": "xboxgiftcard_439_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_439_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_439_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_439_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -16798,19 +16798,19 @@ const games = {
       {
         "id": "nintendoeshop_440_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_440_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_440_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -16823,37 +16823,37 @@ const games = {
       {
         "id": "pubgmobile_441_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_441_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_441_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_441_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_441_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_441_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16866,37 +16866,37 @@ const games = {
       {
         "id": "freefire_442_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_442_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_442_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_442_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_442_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_442_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -16909,37 +16909,37 @@ const games = {
       {
         "id": "highrise_443_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_443_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_443_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_443_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_443_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_443_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16952,31 +16952,31 @@ const games = {
       {
         "id": "roblox_444_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_444_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_444_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_444_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_444_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -16989,25 +16989,25 @@ const games = {
       {
         "id": "fortnite_445_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_445_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_445_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_445_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -17020,37 +17020,37 @@ const games = {
       {
         "id": "callofdutymobile_446_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_446_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_446_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_446_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_446_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_446_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17063,37 +17063,37 @@ const games = {
       {
         "id": "genshinimpact_447_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_447_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_447_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_447_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_447_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_447_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17106,37 +17106,37 @@ const games = {
       {
         "id": "mobilelegends_448_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_448_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_448_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_448_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_448_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_448_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17149,31 +17149,31 @@ const games = {
       {
         "id": "leagueoflegends_449_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_449_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_449_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_449_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_449_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -17186,37 +17186,37 @@ const games = {
       {
         "id": "valorant_450_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_450_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_450_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_450_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_450_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_450_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17229,31 +17229,31 @@ const games = {
       {
         "id": "clashofclans_451_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_451_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_451_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_451_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_451_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17266,25 +17266,25 @@ const games = {
       {
         "id": "apexlegendsmobile_452_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_452_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_452_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_452_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17297,31 +17297,31 @@ const games = {
       {
         "id": "minecraft_453_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_453_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_453_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_453_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_453_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -17334,37 +17334,37 @@ const games = {
       {
         "id": "brawlstars_454_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_454_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_454_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_454_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_454_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_454_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17377,37 +17377,37 @@ const games = {
       {
         "id": "clashroyale_455_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_455_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_455_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_455_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_455_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_455_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17420,31 +17420,31 @@ const games = {
       {
         "id": "eafc24_456_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_456_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_456_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_456_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_456_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17457,37 +17457,37 @@ const games = {
       {
         "id": "tiktok_457_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_457_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_457_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_457_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_457_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_457_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17500,31 +17500,31 @@ const games = {
       {
         "id": "steamwallet_458_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_458_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_458_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_458_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_458_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -17537,25 +17537,25 @@ const games = {
       {
         "id": "playstationstore_459_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_459_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_459_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_459_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -17568,25 +17568,25 @@ const games = {
       {
         "id": "xboxgiftcard_460_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_460_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_460_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_460_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -17599,19 +17599,19 @@ const games = {
       {
         "id": "nintendoeshop_461_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_461_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_461_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -17624,37 +17624,37 @@ const games = {
       {
         "id": "pubgmobile_462_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_462_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_462_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_462_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_462_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_462_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17667,37 +17667,37 @@ const games = {
       {
         "id": "freefire_463_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_463_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_463_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_463_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_463_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_463_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -17710,37 +17710,37 @@ const games = {
       {
         "id": "highrise_464_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_464_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_464_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_464_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_464_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_464_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17753,31 +17753,31 @@ const games = {
       {
         "id": "roblox_465_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_465_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_465_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_465_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_465_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17790,25 +17790,25 @@ const games = {
       {
         "id": "fortnite_466_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_466_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_466_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_466_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -17821,37 +17821,37 @@ const games = {
       {
         "id": "callofdutymobile_467_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_467_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_467_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_467_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_467_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_467_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17864,37 +17864,37 @@ const games = {
       {
         "id": "genshinimpact_468_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_468_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_468_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_468_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_468_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_468_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17907,37 +17907,37 @@ const games = {
       {
         "id": "mobilelegends_469_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_469_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_469_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_469_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_469_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_469_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -17950,31 +17950,31 @@ const games = {
       {
         "id": "leagueoflegends_470_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_470_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_470_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_470_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_470_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -17987,37 +17987,37 @@ const games = {
       {
         "id": "valorant_471_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_471_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_471_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_471_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_471_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_471_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18030,31 +18030,31 @@ const games = {
       {
         "id": "clashofclans_472_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_472_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_472_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_472_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_472_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18067,25 +18067,25 @@ const games = {
       {
         "id": "apexlegendsmobile_473_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_473_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_473_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_473_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18098,31 +18098,31 @@ const games = {
       {
         "id": "minecraft_474_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_474_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_474_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_474_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_474_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -18135,37 +18135,37 @@ const games = {
       {
         "id": "brawlstars_475_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_475_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_475_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_475_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_475_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_475_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18178,37 +18178,37 @@ const games = {
       {
         "id": "clashroyale_476_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_476_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_476_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_476_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_476_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_476_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18221,31 +18221,31 @@ const games = {
       {
         "id": "eafc24_477_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_477_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_477_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_477_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_477_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18258,37 +18258,37 @@ const games = {
       {
         "id": "tiktok_478_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_478_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_478_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_478_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_478_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_478_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18301,31 +18301,31 @@ const games = {
       {
         "id": "steamwallet_479_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_479_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_479_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_479_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_479_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -18338,25 +18338,25 @@ const games = {
       {
         "id": "playstationstore_480_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_480_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_480_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_480_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -18369,25 +18369,25 @@ const games = {
       {
         "id": "xboxgiftcard_481_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_481_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_481_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_481_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -18400,19 +18400,19 @@ const games = {
       {
         "id": "nintendoeshop_482_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_482_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_482_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -18425,37 +18425,37 @@ const games = {
       {
         "id": "pubgmobile_483_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_483_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_483_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_483_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_483_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_483_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18468,37 +18468,37 @@ const games = {
       {
         "id": "freefire_484_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_484_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_484_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_484_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_484_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_484_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -18511,37 +18511,37 @@ const games = {
       {
         "id": "highrise_485_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_485_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_485_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_485_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_485_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_485_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18554,31 +18554,31 @@ const games = {
       {
         "id": "roblox_486_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_486_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_486_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_486_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_486_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18591,25 +18591,25 @@ const games = {
       {
         "id": "fortnite_487_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_487_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_487_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_487_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -18622,37 +18622,37 @@ const games = {
       {
         "id": "callofdutymobile_488_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_488_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_488_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_488_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_488_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_488_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18665,37 +18665,37 @@ const games = {
       {
         "id": "genshinimpact_489_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_489_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_489_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_489_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_489_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_489_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18708,37 +18708,37 @@ const games = {
       {
         "id": "mobilelegends_490_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_490_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_490_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_490_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_490_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_490_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18751,31 +18751,31 @@ const games = {
       {
         "id": "leagueoflegends_491_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_491_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_491_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_491_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_491_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -18788,37 +18788,37 @@ const games = {
       {
         "id": "valorant_492_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_492_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_492_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_492_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_492_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_492_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18831,31 +18831,31 @@ const games = {
       {
         "id": "clashofclans_493_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_493_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_493_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_493_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_493_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18868,25 +18868,25 @@ const games = {
       {
         "id": "apexlegendsmobile_494_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_494_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_494_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_494_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18899,31 +18899,31 @@ const games = {
       {
         "id": "minecraft_495_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_495_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_495_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_495_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_495_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -18936,37 +18936,37 @@ const games = {
       {
         "id": "brawlstars_496_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_496_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_496_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_496_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_496_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_496_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -18979,37 +18979,37 @@ const games = {
       {
         "id": "clashroyale_497_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_497_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_497_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_497_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_497_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_497_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19022,31 +19022,31 @@ const games = {
       {
         "id": "eafc24_498_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_498_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_498_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_498_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_498_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19059,37 +19059,37 @@ const games = {
       {
         "id": "tiktok_499_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_499_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_499_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_499_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_499_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_499_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19102,31 +19102,31 @@ const games = {
       {
         "id": "steamwallet_500_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_500_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_500_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_500_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_500_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -19139,25 +19139,25 @@ const games = {
       {
         "id": "playstationstore_501_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_501_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_501_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_501_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -19170,25 +19170,25 @@ const games = {
       {
         "id": "xboxgiftcard_502_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_502_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_502_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_502_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -19201,19 +19201,19 @@ const games = {
       {
         "id": "nintendoeshop_503_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_503_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_503_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -19226,37 +19226,37 @@ const games = {
       {
         "id": "pubgmobile_504_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_504_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_504_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_504_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_504_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_504_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19269,37 +19269,37 @@ const games = {
       {
         "id": "freefire_505_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_505_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_505_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_505_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_505_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_505_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -19312,37 +19312,37 @@ const games = {
       {
         "id": "highrise_506_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_506_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_506_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_506_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_506_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_506_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19355,31 +19355,31 @@ const games = {
       {
         "id": "roblox_507_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_507_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_507_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_507_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_507_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19392,25 +19392,25 @@ const games = {
       {
         "id": "fortnite_508_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_508_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_508_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_508_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -19423,37 +19423,37 @@ const games = {
       {
         "id": "callofdutymobile_509_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_509_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_509_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_509_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_509_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_509_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19466,37 +19466,37 @@ const games = {
       {
         "id": "genshinimpact_510_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_510_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_510_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_510_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_510_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_510_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19509,37 +19509,37 @@ const games = {
       {
         "id": "mobilelegends_511_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_511_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_511_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_511_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_511_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_511_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19552,31 +19552,31 @@ const games = {
       {
         "id": "leagueoflegends_512_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_512_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_512_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_512_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_512_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -19589,37 +19589,37 @@ const games = {
       {
         "id": "valorant_513_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_513_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_513_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_513_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_513_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_513_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19632,31 +19632,31 @@ const games = {
       {
         "id": "clashofclans_514_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_514_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_514_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_514_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_514_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19669,25 +19669,25 @@ const games = {
       {
         "id": "apexlegendsmobile_515_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_515_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_515_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_515_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19700,31 +19700,31 @@ const games = {
       {
         "id": "minecraft_516_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_516_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_516_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_516_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_516_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -19737,37 +19737,37 @@ const games = {
       {
         "id": "brawlstars_517_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_517_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_517_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_517_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_517_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_517_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19780,37 +19780,37 @@ const games = {
       {
         "id": "clashroyale_518_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_518_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_518_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_518_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_518_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_518_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19823,31 +19823,31 @@ const games = {
       {
         "id": "eafc24_519_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_519_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_519_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_519_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_519_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19860,37 +19860,37 @@ const games = {
       {
         "id": "tiktok_520_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_520_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_520_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_520_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_520_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_520_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -19903,31 +19903,31 @@ const games = {
       {
         "id": "steamwallet_521_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_521_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_521_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_521_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_521_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -19940,25 +19940,25 @@ const games = {
       {
         "id": "playstationstore_522_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_522_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_522_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_522_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -19971,25 +19971,25 @@ const games = {
       {
         "id": "xboxgiftcard_523_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_523_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_523_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_523_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -20002,19 +20002,19 @@ const games = {
       {
         "id": "nintendoeshop_524_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_524_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_524_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -20027,37 +20027,37 @@ const games = {
       {
         "id": "pubgmobile_525_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_525_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_525_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_525_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_525_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_525_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20070,37 +20070,37 @@ const games = {
       {
         "id": "freefire_526_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_526_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_526_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_526_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_526_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_526_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -20113,37 +20113,37 @@ const games = {
       {
         "id": "highrise_527_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_527_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_527_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_527_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_527_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_527_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20156,31 +20156,31 @@ const games = {
       {
         "id": "roblox_528_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_528_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_528_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_528_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_528_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20193,25 +20193,25 @@ const games = {
       {
         "id": "fortnite_529_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_529_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_529_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_529_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -20224,37 +20224,37 @@ const games = {
       {
         "id": "callofdutymobile_530_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_530_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_530_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_530_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_530_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_530_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20267,37 +20267,37 @@ const games = {
       {
         "id": "genshinimpact_531_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_531_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_531_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_531_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_531_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_531_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20310,37 +20310,37 @@ const games = {
       {
         "id": "mobilelegends_532_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_532_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_532_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_532_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_532_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_532_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20353,31 +20353,31 @@ const games = {
       {
         "id": "leagueoflegends_533_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_533_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_533_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_533_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_533_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -20390,37 +20390,37 @@ const games = {
       {
         "id": "valorant_534_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_534_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_534_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_534_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_534_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_534_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20433,31 +20433,31 @@ const games = {
       {
         "id": "clashofclans_535_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_535_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_535_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_535_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_535_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20470,25 +20470,25 @@ const games = {
       {
         "id": "apexlegendsmobile_536_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_536_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_536_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_536_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20501,31 +20501,31 @@ const games = {
       {
         "id": "minecraft_537_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_537_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_537_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_537_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_537_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -20538,37 +20538,37 @@ const games = {
       {
         "id": "brawlstars_538_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_538_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_538_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_538_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_538_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_538_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20581,37 +20581,37 @@ const games = {
       {
         "id": "clashroyale_539_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_539_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_539_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_539_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_539_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_539_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20624,31 +20624,31 @@ const games = {
       {
         "id": "eafc24_540_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_540_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_540_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_540_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_540_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20661,37 +20661,37 @@ const games = {
       {
         "id": "tiktok_541_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_541_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_541_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_541_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_541_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_541_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20704,31 +20704,31 @@ const games = {
       {
         "id": "steamwallet_542_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_542_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_542_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_542_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_542_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -20741,25 +20741,25 @@ const games = {
       {
         "id": "playstationstore_543_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_543_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_543_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_543_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -20772,25 +20772,25 @@ const games = {
       {
         "id": "xboxgiftcard_544_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_544_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_544_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_544_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -20803,19 +20803,19 @@ const games = {
       {
         "id": "nintendoeshop_545_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_545_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_545_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -20828,37 +20828,37 @@ const games = {
       {
         "id": "pubgmobile_546_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_546_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_546_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_546_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_546_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_546_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20871,37 +20871,37 @@ const games = {
       {
         "id": "freefire_547_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_547_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_547_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_547_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_547_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_547_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -20914,37 +20914,37 @@ const games = {
       {
         "id": "highrise_548_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_548_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_548_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_548_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_548_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_548_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20957,31 +20957,31 @@ const games = {
       {
         "id": "roblox_549_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_549_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_549_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_549_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_549_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -20994,25 +20994,25 @@ const games = {
       {
         "id": "fortnite_550_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_550_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_550_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_550_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -21025,37 +21025,37 @@ const games = {
       {
         "id": "callofdutymobile_551_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_551_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_551_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_551_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_551_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_551_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21068,37 +21068,37 @@ const games = {
       {
         "id": "genshinimpact_552_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_552_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_552_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_552_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_552_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_552_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21111,37 +21111,37 @@ const games = {
       {
         "id": "mobilelegends_553_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_553_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_553_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_553_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_553_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_553_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21154,31 +21154,31 @@ const games = {
       {
         "id": "leagueoflegends_554_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_554_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_554_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_554_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_554_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -21191,37 +21191,37 @@ const games = {
       {
         "id": "valorant_555_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_555_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_555_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_555_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_555_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_555_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21234,31 +21234,31 @@ const games = {
       {
         "id": "clashofclans_556_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_556_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_556_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_556_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_556_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21271,25 +21271,25 @@ const games = {
       {
         "id": "apexlegendsmobile_557_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_557_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_557_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_557_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21302,31 +21302,31 @@ const games = {
       {
         "id": "minecraft_558_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_558_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_558_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_558_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_558_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -21339,37 +21339,37 @@ const games = {
       {
         "id": "brawlstars_559_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_559_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_559_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_559_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_559_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_559_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21382,37 +21382,37 @@ const games = {
       {
         "id": "clashroyale_560_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_560_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_560_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_560_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_560_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_560_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21425,31 +21425,31 @@ const games = {
       {
         "id": "eafc24_561_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_561_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_561_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_561_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_561_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21462,37 +21462,37 @@ const games = {
       {
         "id": "tiktok_562_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_562_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_562_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_562_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_562_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_562_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21505,31 +21505,31 @@ const games = {
       {
         "id": "steamwallet_563_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_563_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_563_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_563_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_563_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -21542,25 +21542,25 @@ const games = {
       {
         "id": "playstationstore_564_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_564_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_564_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_564_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -21573,25 +21573,25 @@ const games = {
       {
         "id": "xboxgiftcard_565_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_565_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_565_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_565_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -21604,19 +21604,19 @@ const games = {
       {
         "id": "nintendoeshop_566_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_566_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_566_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -21629,37 +21629,37 @@ const games = {
       {
         "id": "pubgmobile_567_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_567_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_567_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_567_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_567_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_567_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21672,37 +21672,37 @@ const games = {
       {
         "id": "freefire_568_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_568_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_568_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_568_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_568_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_568_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -21715,37 +21715,37 @@ const games = {
       {
         "id": "highrise_569_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_569_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_569_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_569_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_569_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_569_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21758,31 +21758,31 @@ const games = {
       {
         "id": "roblox_570_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_570_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_570_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_570_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_570_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21795,25 +21795,25 @@ const games = {
       {
         "id": "fortnite_571_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_571_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_571_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_571_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -21826,37 +21826,37 @@ const games = {
       {
         "id": "callofdutymobile_572_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_572_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_572_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_572_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_572_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_572_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21869,37 +21869,37 @@ const games = {
       {
         "id": "genshinimpact_573_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_573_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_573_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_573_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_573_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_573_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21912,37 +21912,37 @@ const games = {
       {
         "id": "mobilelegends_574_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_574_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_574_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_574_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_574_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_574_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -21955,31 +21955,31 @@ const games = {
       {
         "id": "leagueoflegends_575_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_575_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_575_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_575_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_575_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -21992,37 +21992,37 @@ const games = {
       {
         "id": "valorant_576_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_576_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_576_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_576_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_576_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_576_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22035,31 +22035,31 @@ const games = {
       {
         "id": "clashofclans_577_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_577_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_577_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_577_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_577_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22072,25 +22072,25 @@ const games = {
       {
         "id": "apexlegendsmobile_578_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_578_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_578_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_578_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22103,31 +22103,31 @@ const games = {
       {
         "id": "minecraft_579_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_579_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_579_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_579_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_579_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -22140,37 +22140,37 @@ const games = {
       {
         "id": "brawlstars_580_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_580_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_580_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_580_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_580_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_580_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22183,37 +22183,37 @@ const games = {
       {
         "id": "clashroyale_581_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_581_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_581_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_581_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_581_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_581_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22226,31 +22226,31 @@ const games = {
       {
         "id": "eafc24_582_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_582_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_582_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_582_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_582_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22263,37 +22263,37 @@ const games = {
       {
         "id": "tiktok_583_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_583_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_583_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_583_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_583_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_583_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22306,31 +22306,31 @@ const games = {
       {
         "id": "steamwallet_584_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_584_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_584_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_584_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_584_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -22343,25 +22343,25 @@ const games = {
       {
         "id": "playstationstore_585_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_585_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_585_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_585_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -22374,25 +22374,25 @@ const games = {
       {
         "id": "xboxgiftcard_586_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_586_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_586_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_586_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -22405,19 +22405,19 @@ const games = {
       {
         "id": "nintendoeshop_587_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_587_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_587_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -22430,37 +22430,37 @@ const games = {
       {
         "id": "pubgmobile_588_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_588_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_588_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_588_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_588_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_588_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22473,37 +22473,37 @@ const games = {
       {
         "id": "freefire_589_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_589_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_589_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_589_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_589_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_589_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -22516,37 +22516,37 @@ const games = {
       {
         "id": "highrise_590_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_590_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_590_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_590_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_590_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_590_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22559,31 +22559,31 @@ const games = {
       {
         "id": "roblox_591_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_591_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_591_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_591_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_591_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22596,25 +22596,25 @@ const games = {
       {
         "id": "fortnite_592_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_592_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_592_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_592_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -22627,37 +22627,37 @@ const games = {
       {
         "id": "callofdutymobile_593_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_593_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_593_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_593_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_593_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_593_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22670,37 +22670,37 @@ const games = {
       {
         "id": "genshinimpact_594_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_594_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_594_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_594_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_594_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_594_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22713,37 +22713,37 @@ const games = {
       {
         "id": "mobilelegends_595_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_595_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_595_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_595_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_595_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_595_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22756,31 +22756,31 @@ const games = {
       {
         "id": "leagueoflegends_596_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_596_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_596_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_596_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_596_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -22793,37 +22793,37 @@ const games = {
       {
         "id": "valorant_597_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_597_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_597_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_597_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_597_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_597_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22836,31 +22836,31 @@ const games = {
       {
         "id": "clashofclans_598_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_598_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_598_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_598_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_598_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22873,25 +22873,25 @@ const games = {
       {
         "id": "apexlegendsmobile_599_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_599_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_599_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_599_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22904,31 +22904,31 @@ const games = {
       {
         "id": "minecraft_600_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_600_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_600_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_600_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_600_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -22941,37 +22941,37 @@ const games = {
       {
         "id": "brawlstars_601_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_601_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_601_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_601_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_601_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_601_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -22984,37 +22984,37 @@ const games = {
       {
         "id": "clashroyale_602_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_602_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_602_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_602_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_602_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_602_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23027,31 +23027,31 @@ const games = {
       {
         "id": "eafc24_603_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_603_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_603_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_603_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_603_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23064,37 +23064,37 @@ const games = {
       {
         "id": "tiktok_604_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_604_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_604_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_604_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_604_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_604_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23107,31 +23107,31 @@ const games = {
       {
         "id": "steamwallet_605_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_605_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_605_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_605_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_605_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -23144,25 +23144,25 @@ const games = {
       {
         "id": "playstationstore_606_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_606_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_606_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_606_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -23175,25 +23175,25 @@ const games = {
       {
         "id": "xboxgiftcard_607_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_607_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_607_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_607_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -23206,19 +23206,19 @@ const games = {
       {
         "id": "nintendoeshop_608_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_608_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_608_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -23231,37 +23231,37 @@ const games = {
       {
         "id": "pubgmobile_609_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_609_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_609_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_609_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_609_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_609_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23274,37 +23274,37 @@ const games = {
       {
         "id": "freefire_610_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_610_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_610_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_610_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_610_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_610_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -23317,37 +23317,37 @@ const games = {
       {
         "id": "highrise_611_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_611_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_611_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_611_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_611_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_611_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23360,31 +23360,31 @@ const games = {
       {
         "id": "roblox_612_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_612_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_612_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_612_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_612_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23397,25 +23397,25 @@ const games = {
       {
         "id": "fortnite_613_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_613_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_613_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_613_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -23428,37 +23428,37 @@ const games = {
       {
         "id": "callofdutymobile_614_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_614_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_614_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_614_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_614_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_614_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23471,37 +23471,37 @@ const games = {
       {
         "id": "genshinimpact_615_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_615_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_615_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_615_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_615_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_615_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23514,37 +23514,37 @@ const games = {
       {
         "id": "mobilelegends_616_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_616_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_616_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_616_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_616_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_616_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23557,31 +23557,31 @@ const games = {
       {
         "id": "leagueoflegends_617_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_617_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_617_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_617_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_617_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -23594,37 +23594,37 @@ const games = {
       {
         "id": "valorant_618_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_618_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_618_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_618_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_618_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_618_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23637,31 +23637,31 @@ const games = {
       {
         "id": "clashofclans_619_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_619_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_619_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_619_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_619_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23674,25 +23674,25 @@ const games = {
       {
         "id": "apexlegendsmobile_620_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_620_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_620_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_620_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23705,31 +23705,31 @@ const games = {
       {
         "id": "minecraft_621_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_621_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_621_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_621_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_621_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -23742,37 +23742,37 @@ const games = {
       {
         "id": "brawlstars_622_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_622_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_622_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_622_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_622_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_622_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23785,37 +23785,37 @@ const games = {
       {
         "id": "clashroyale_623_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_623_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_623_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_623_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_623_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_623_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23828,31 +23828,31 @@ const games = {
       {
         "id": "eafc24_624_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_624_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_624_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_624_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_624_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23865,37 +23865,37 @@ const games = {
       {
         "id": "tiktok_625_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_625_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_625_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_625_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_625_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_625_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -23908,31 +23908,31 @@ const games = {
       {
         "id": "steamwallet_626_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_626_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_626_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_626_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_626_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -23945,25 +23945,25 @@ const games = {
       {
         "id": "playstationstore_627_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_627_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_627_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_627_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -23976,25 +23976,25 @@ const games = {
       {
         "id": "xboxgiftcard_628_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_628_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_628_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_628_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -24007,19 +24007,19 @@ const games = {
       {
         "id": "nintendoeshop_629_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_629_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_629_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -24032,37 +24032,37 @@ const games = {
       {
         "id": "pubgmobile_630_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_630_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_630_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_630_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_630_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_630_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24075,37 +24075,37 @@ const games = {
       {
         "id": "freefire_631_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_631_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_631_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_631_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_631_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_631_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -24118,37 +24118,37 @@ const games = {
       {
         "id": "highrise_632_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_632_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_632_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_632_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_632_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_632_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24161,31 +24161,31 @@ const games = {
       {
         "id": "roblox_633_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_633_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_633_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_633_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_633_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24198,25 +24198,25 @@ const games = {
       {
         "id": "fortnite_634_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_634_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_634_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_634_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -24229,37 +24229,37 @@ const games = {
       {
         "id": "callofdutymobile_635_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_635_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_635_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_635_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_635_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_635_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24272,37 +24272,37 @@ const games = {
       {
         "id": "genshinimpact_636_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_636_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_636_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_636_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_636_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_636_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24315,37 +24315,37 @@ const games = {
       {
         "id": "mobilelegends_637_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_637_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_637_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_637_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_637_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_637_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24358,31 +24358,31 @@ const games = {
       {
         "id": "leagueoflegends_638_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_638_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_638_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_638_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_638_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -24395,37 +24395,37 @@ const games = {
       {
         "id": "valorant_639_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_639_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_639_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_639_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_639_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_639_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24438,31 +24438,31 @@ const games = {
       {
         "id": "clashofclans_640_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_640_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_640_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_640_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_640_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24475,25 +24475,25 @@ const games = {
       {
         "id": "apexlegendsmobile_641_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_641_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_641_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_641_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24506,31 +24506,31 @@ const games = {
       {
         "id": "minecraft_642_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_642_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_642_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_642_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_642_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -24543,37 +24543,37 @@ const games = {
       {
         "id": "brawlstars_643_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_643_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_643_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_643_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_643_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_643_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24586,37 +24586,37 @@ const games = {
       {
         "id": "clashroyale_644_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_644_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_644_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_644_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_644_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_644_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24629,31 +24629,31 @@ const games = {
       {
         "id": "eafc24_645_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_645_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_645_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_645_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_645_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24666,37 +24666,37 @@ const games = {
       {
         "id": "tiktok_646_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_646_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_646_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_646_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_646_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_646_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24709,31 +24709,31 @@ const games = {
       {
         "id": "steamwallet_647_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_647_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_647_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_647_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_647_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -24746,25 +24746,25 @@ const games = {
       {
         "id": "playstationstore_648_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_648_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_648_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_648_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -24777,25 +24777,25 @@ const games = {
       {
         "id": "xboxgiftcard_649_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_649_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_649_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_649_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -24808,19 +24808,19 @@ const games = {
       {
         "id": "nintendoeshop_650_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_650_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_650_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -24833,37 +24833,37 @@ const games = {
       {
         "id": "pubgmobile_651_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_651_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_651_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_651_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_651_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_651_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24876,37 +24876,37 @@ const games = {
       {
         "id": "freefire_652_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_652_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_652_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_652_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_652_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_652_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -24919,37 +24919,37 @@ const games = {
       {
         "id": "highrise_653_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_653_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_653_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_653_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_653_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_653_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24962,31 +24962,31 @@ const games = {
       {
         "id": "roblox_654_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_654_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_654_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_654_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_654_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -24999,25 +24999,25 @@ const games = {
       {
         "id": "fortnite_655_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_655_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_655_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_655_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -25030,37 +25030,37 @@ const games = {
       {
         "id": "callofdutymobile_656_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_656_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_656_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_656_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_656_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_656_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25073,37 +25073,37 @@ const games = {
       {
         "id": "genshinimpact_657_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_657_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_657_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_657_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_657_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_657_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25116,37 +25116,37 @@ const games = {
       {
         "id": "mobilelegends_658_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_658_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_658_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_658_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_658_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_658_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25159,31 +25159,31 @@ const games = {
       {
         "id": "leagueoflegends_659_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_659_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_659_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_659_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_659_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -25196,37 +25196,37 @@ const games = {
       {
         "id": "valorant_660_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_660_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_660_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_660_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_660_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_660_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25239,31 +25239,31 @@ const games = {
       {
         "id": "clashofclans_661_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_661_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_661_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_661_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_661_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25276,25 +25276,25 @@ const games = {
       {
         "id": "apexlegendsmobile_662_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_662_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_662_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_662_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25307,31 +25307,31 @@ const games = {
       {
         "id": "minecraft_663_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_663_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_663_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_663_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_663_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -25344,37 +25344,37 @@ const games = {
       {
         "id": "brawlstars_664_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_664_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_664_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_664_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_664_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_664_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25387,37 +25387,37 @@ const games = {
       {
         "id": "clashroyale_665_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_665_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_665_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_665_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_665_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_665_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25430,31 +25430,31 @@ const games = {
       {
         "id": "eafc24_666_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_666_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_666_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_666_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_666_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25467,37 +25467,37 @@ const games = {
       {
         "id": "tiktok_667_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_667_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_667_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_667_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_667_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_667_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25510,31 +25510,31 @@ const games = {
       {
         "id": "steamwallet_668_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_668_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_668_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_668_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_668_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -25547,25 +25547,25 @@ const games = {
       {
         "id": "playstationstore_669_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_669_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_669_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_669_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -25578,25 +25578,25 @@ const games = {
       {
         "id": "xboxgiftcard_670_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_670_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_670_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_670_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -25609,19 +25609,19 @@ const games = {
       {
         "id": "nintendoeshop_671_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_671_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_671_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -25634,37 +25634,37 @@ const games = {
       {
         "id": "pubgmobile_672_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_672_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_672_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_672_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_672_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_672_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25677,37 +25677,37 @@ const games = {
       {
         "id": "freefire_673_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_673_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_673_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_673_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_673_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_673_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -25720,37 +25720,37 @@ const games = {
       {
         "id": "highrise_674_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_674_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_674_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_674_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_674_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_674_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25763,31 +25763,31 @@ const games = {
       {
         "id": "roblox_675_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_675_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_675_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_675_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_675_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25800,25 +25800,25 @@ const games = {
       {
         "id": "fortnite_676_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_676_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_676_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_676_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -25831,37 +25831,37 @@ const games = {
       {
         "id": "callofdutymobile_677_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_677_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_677_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_677_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_677_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_677_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25874,37 +25874,37 @@ const games = {
       {
         "id": "genshinimpact_678_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_678_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_678_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_678_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_678_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_678_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25917,37 +25917,37 @@ const games = {
       {
         "id": "mobilelegends_679_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_679_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_679_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_679_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_679_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_679_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -25960,31 +25960,31 @@ const games = {
       {
         "id": "leagueoflegends_680_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_680_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_680_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_680_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_680_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -25997,37 +25997,37 @@ const games = {
       {
         "id": "valorant_681_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_681_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_681_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_681_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_681_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_681_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26040,31 +26040,31 @@ const games = {
       {
         "id": "clashofclans_682_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_682_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_682_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_682_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_682_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26077,25 +26077,25 @@ const games = {
       {
         "id": "apexlegendsmobile_683_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_683_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_683_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_683_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26108,31 +26108,31 @@ const games = {
       {
         "id": "minecraft_684_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_684_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_684_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_684_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_684_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -26145,37 +26145,37 @@ const games = {
       {
         "id": "brawlstars_685_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_685_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_685_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_685_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_685_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_685_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26188,37 +26188,37 @@ const games = {
       {
         "id": "clashroyale_686_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_686_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_686_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_686_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_686_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_686_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26231,31 +26231,31 @@ const games = {
       {
         "id": "eafc24_687_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_687_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_687_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_687_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_687_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26268,37 +26268,37 @@ const games = {
       {
         "id": "tiktok_688_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_688_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_688_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_688_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_688_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_688_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26311,31 +26311,31 @@ const games = {
       {
         "id": "steamwallet_689_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_689_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_689_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_689_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_689_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -26348,25 +26348,25 @@ const games = {
       {
         "id": "playstationstore_690_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_690_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_690_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_690_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -26379,25 +26379,25 @@ const games = {
       {
         "id": "xboxgiftcard_691_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_691_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_691_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_691_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -26410,19 +26410,19 @@ const games = {
       {
         "id": "nintendoeshop_692_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_692_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_692_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -26435,37 +26435,37 @@ const games = {
       {
         "id": "pubgmobile_693_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_693_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_693_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_693_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_693_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_693_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26478,37 +26478,37 @@ const games = {
       {
         "id": "freefire_694_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_694_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_694_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_694_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_694_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_694_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -26521,37 +26521,37 @@ const games = {
       {
         "id": "highrise_695_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_695_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_695_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_695_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_695_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_695_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26564,31 +26564,31 @@ const games = {
       {
         "id": "roblox_696_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_696_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_696_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_696_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_696_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26601,25 +26601,25 @@ const games = {
       {
         "id": "fortnite_697_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_697_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_697_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_697_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -26632,37 +26632,37 @@ const games = {
       {
         "id": "callofdutymobile_698_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_698_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_698_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_698_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_698_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_698_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26675,37 +26675,37 @@ const games = {
       {
         "id": "genshinimpact_699_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_699_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_699_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_699_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_699_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_699_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26718,37 +26718,37 @@ const games = {
       {
         "id": "mobilelegends_700_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_700_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_700_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_700_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_700_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_700_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26761,31 +26761,31 @@ const games = {
       {
         "id": "leagueoflegends_701_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_701_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_701_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_701_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_701_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -26798,37 +26798,37 @@ const games = {
       {
         "id": "valorant_702_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_702_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_702_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_702_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_702_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_702_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26841,31 +26841,31 @@ const games = {
       {
         "id": "clashofclans_703_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_703_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_703_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_703_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_703_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26878,25 +26878,25 @@ const games = {
       {
         "id": "apexlegendsmobile_704_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_704_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_704_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_704_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26909,31 +26909,31 @@ const games = {
       {
         "id": "minecraft_705_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_705_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_705_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_705_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_705_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -26946,37 +26946,37 @@ const games = {
       {
         "id": "brawlstars_706_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_706_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_706_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_706_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_706_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_706_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -26989,37 +26989,37 @@ const games = {
       {
         "id": "clashroyale_707_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_707_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_707_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_707_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_707_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_707_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27032,31 +27032,31 @@ const games = {
       {
         "id": "eafc24_708_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_708_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_708_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_708_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_708_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27069,37 +27069,37 @@ const games = {
       {
         "id": "tiktok_709_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_709_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_709_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_709_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_709_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_709_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27112,31 +27112,31 @@ const games = {
       {
         "id": "steamwallet_710_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_710_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_710_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_710_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_710_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -27149,25 +27149,25 @@ const games = {
       {
         "id": "playstationstore_711_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_711_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_711_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_711_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -27180,25 +27180,25 @@ const games = {
       {
         "id": "xboxgiftcard_712_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_712_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_712_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_712_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -27211,19 +27211,19 @@ const games = {
       {
         "id": "nintendoeshop_713_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_713_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_713_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -27236,37 +27236,37 @@ const games = {
       {
         "id": "pubgmobile_714_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_714_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_714_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_714_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_714_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_714_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27279,37 +27279,37 @@ const games = {
       {
         "id": "freefire_715_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_715_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_715_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_715_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_715_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_715_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -27322,37 +27322,37 @@ const games = {
       {
         "id": "highrise_716_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_716_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_716_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_716_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_716_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_716_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27365,31 +27365,31 @@ const games = {
       {
         "id": "roblox_717_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_717_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_717_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_717_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_717_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27402,25 +27402,25 @@ const games = {
       {
         "id": "fortnite_718_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_718_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_718_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_718_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -27433,37 +27433,37 @@ const games = {
       {
         "id": "callofdutymobile_719_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_719_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_719_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_719_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_719_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_719_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27476,37 +27476,37 @@ const games = {
       {
         "id": "genshinimpact_720_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_720_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_720_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_720_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_720_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_720_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27519,37 +27519,37 @@ const games = {
       {
         "id": "mobilelegends_721_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_721_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_721_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_721_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_721_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_721_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27562,31 +27562,31 @@ const games = {
       {
         "id": "leagueoflegends_722_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_722_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_722_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_722_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_722_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -27599,37 +27599,37 @@ const games = {
       {
         "id": "valorant_723_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_723_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_723_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_723_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_723_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_723_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27642,31 +27642,31 @@ const games = {
       {
         "id": "clashofclans_724_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_724_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_724_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_724_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_724_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27679,25 +27679,25 @@ const games = {
       {
         "id": "apexlegendsmobile_725_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_725_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_725_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_725_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27710,31 +27710,31 @@ const games = {
       {
         "id": "minecraft_726_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_726_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_726_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_726_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_726_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -27747,37 +27747,37 @@ const games = {
       {
         "id": "brawlstars_727_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_727_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_727_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_727_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_727_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_727_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27790,37 +27790,37 @@ const games = {
       {
         "id": "clashroyale_728_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_728_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_728_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_728_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_728_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_728_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27833,31 +27833,31 @@ const games = {
       {
         "id": "eafc24_729_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_729_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_729_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_729_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_729_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27870,37 +27870,37 @@ const games = {
       {
         "id": "tiktok_730_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_730_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_730_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_730_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_730_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_730_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -27913,31 +27913,31 @@ const games = {
       {
         "id": "steamwallet_731_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_731_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_731_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_731_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_731_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -27950,25 +27950,25 @@ const games = {
       {
         "id": "playstationstore_732_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_732_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_732_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_732_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -27981,25 +27981,25 @@ const games = {
       {
         "id": "xboxgiftcard_733_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_733_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_733_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_733_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -28012,19 +28012,19 @@ const games = {
       {
         "id": "nintendoeshop_734_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_734_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_734_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -28037,37 +28037,37 @@ const games = {
       {
         "id": "pubgmobile_735_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_735_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_735_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_735_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_735_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_735_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28080,37 +28080,37 @@ const games = {
       {
         "id": "freefire_736_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_736_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_736_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_736_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_736_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_736_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -28123,37 +28123,37 @@ const games = {
       {
         "id": "highrise_737_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_737_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_737_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_737_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_737_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_737_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28166,31 +28166,31 @@ const games = {
       {
         "id": "roblox_738_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_738_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_738_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_738_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_738_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28203,25 +28203,25 @@ const games = {
       {
         "id": "fortnite_739_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_739_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_739_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_739_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -28234,37 +28234,37 @@ const games = {
       {
         "id": "callofdutymobile_740_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_740_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_740_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_740_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_740_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_740_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28277,37 +28277,37 @@ const games = {
       {
         "id": "genshinimpact_741_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_741_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_741_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_741_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_741_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_741_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28320,37 +28320,37 @@ const games = {
       {
         "id": "mobilelegends_742_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_742_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_742_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_742_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_742_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_742_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28363,31 +28363,31 @@ const games = {
       {
         "id": "leagueoflegends_743_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_743_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_743_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_743_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_743_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -28400,37 +28400,37 @@ const games = {
       {
         "id": "valorant_744_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_744_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_744_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_744_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_744_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_744_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28443,31 +28443,31 @@ const games = {
       {
         "id": "clashofclans_745_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_745_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_745_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_745_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_745_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28480,25 +28480,25 @@ const games = {
       {
         "id": "apexlegendsmobile_746_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_746_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_746_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_746_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28511,31 +28511,31 @@ const games = {
       {
         "id": "minecraft_747_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_747_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_747_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_747_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_747_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -28548,37 +28548,37 @@ const games = {
       {
         "id": "brawlstars_748_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_748_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_748_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_748_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_748_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_748_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28591,37 +28591,37 @@ const games = {
       {
         "id": "clashroyale_749_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_749_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_749_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_749_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_749_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_749_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28634,31 +28634,31 @@ const games = {
       {
         "id": "eafc24_750_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_750_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_750_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_750_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_750_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28671,37 +28671,37 @@ const games = {
       {
         "id": "tiktok_751_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_751_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_751_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_751_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_751_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_751_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28714,31 +28714,31 @@ const games = {
       {
         "id": "steamwallet_752_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_752_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_752_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_752_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_752_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -28751,25 +28751,25 @@ const games = {
       {
         "id": "playstationstore_753_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_753_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_753_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_753_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -28782,25 +28782,25 @@ const games = {
       {
         "id": "xboxgiftcard_754_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_754_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_754_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_754_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -28813,19 +28813,19 @@ const games = {
       {
         "id": "nintendoeshop_755_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_755_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_755_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -28838,37 +28838,37 @@ const games = {
       {
         "id": "pubgmobile_756_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_756_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_756_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_756_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_756_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_756_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28881,37 +28881,37 @@ const games = {
       {
         "id": "freefire_757_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_757_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_757_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_757_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_757_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_757_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -28924,37 +28924,37 @@ const games = {
       {
         "id": "highrise_758_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_758_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_758_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_758_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_758_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_758_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -28967,31 +28967,31 @@ const games = {
       {
         "id": "roblox_759_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_759_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_759_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_759_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_759_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29004,25 +29004,25 @@ const games = {
       {
         "id": "fortnite_760_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_760_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_760_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_760_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -29035,37 +29035,37 @@ const games = {
       {
         "id": "callofdutymobile_761_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_761_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_761_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_761_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_761_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_761_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29078,37 +29078,37 @@ const games = {
       {
         "id": "genshinimpact_762_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_762_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_762_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_762_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_762_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_762_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29121,37 +29121,37 @@ const games = {
       {
         "id": "mobilelegends_763_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_763_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_763_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_763_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_763_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_763_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29164,31 +29164,31 @@ const games = {
       {
         "id": "leagueoflegends_764_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_764_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_764_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_764_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_764_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -29201,37 +29201,37 @@ const games = {
       {
         "id": "valorant_765_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_765_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_765_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_765_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_765_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_765_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29244,31 +29244,31 @@ const games = {
       {
         "id": "clashofclans_766_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_766_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_766_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_766_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_766_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29281,25 +29281,25 @@ const games = {
       {
         "id": "apexlegendsmobile_767_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_767_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_767_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_767_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29312,31 +29312,31 @@ const games = {
       {
         "id": "minecraft_768_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_768_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_768_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_768_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_768_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -29349,37 +29349,37 @@ const games = {
       {
         "id": "brawlstars_769_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_769_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_769_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_769_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_769_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_769_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29392,37 +29392,37 @@ const games = {
       {
         "id": "clashroyale_770_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_770_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_770_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_770_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_770_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_770_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29435,31 +29435,31 @@ const games = {
       {
         "id": "eafc24_771_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_771_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_771_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_771_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_771_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29472,37 +29472,37 @@ const games = {
       {
         "id": "tiktok_772_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_772_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_772_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_772_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_772_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_772_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29515,31 +29515,31 @@ const games = {
       {
         "id": "steamwallet_773_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_773_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_773_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_773_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_773_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -29552,25 +29552,25 @@ const games = {
       {
         "id": "playstationstore_774_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_774_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_774_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_774_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -29583,25 +29583,25 @@ const games = {
       {
         "id": "xboxgiftcard_775_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_775_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_775_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_775_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -29614,19 +29614,19 @@ const games = {
       {
         "id": "nintendoeshop_776_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_776_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_776_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -29639,37 +29639,37 @@ const games = {
       {
         "id": "pubgmobile_777_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_777_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_777_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_777_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_777_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_777_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29682,37 +29682,37 @@ const games = {
       {
         "id": "freefire_778_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_778_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_778_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_778_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_778_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_778_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -29725,37 +29725,37 @@ const games = {
       {
         "id": "highrise_779_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_779_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_779_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_779_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_779_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_779_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29768,31 +29768,31 @@ const games = {
       {
         "id": "roblox_780_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_780_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_780_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_780_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_780_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29805,25 +29805,25 @@ const games = {
       {
         "id": "fortnite_781_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_781_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_781_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_781_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -29836,37 +29836,37 @@ const games = {
       {
         "id": "callofdutymobile_782_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_782_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_782_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_782_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_782_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_782_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29879,37 +29879,37 @@ const games = {
       {
         "id": "genshinimpact_783_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_783_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_783_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_783_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_783_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_783_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29922,37 +29922,37 @@ const games = {
       {
         "id": "mobilelegends_784_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_784_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_784_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_784_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_784_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_784_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -29965,31 +29965,31 @@ const games = {
       {
         "id": "leagueoflegends_785_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_785_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_785_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_785_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_785_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -30002,37 +30002,37 @@ const games = {
       {
         "id": "valorant_786_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_786_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_786_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_786_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_786_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_786_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30045,31 +30045,31 @@ const games = {
       {
         "id": "clashofclans_787_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_787_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_787_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_787_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_787_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30082,25 +30082,25 @@ const games = {
       {
         "id": "apexlegendsmobile_788_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_788_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_788_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_788_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30113,31 +30113,31 @@ const games = {
       {
         "id": "minecraft_789_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_789_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_789_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_789_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_789_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -30150,37 +30150,37 @@ const games = {
       {
         "id": "brawlstars_790_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_790_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_790_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_790_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_790_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_790_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30193,37 +30193,37 @@ const games = {
       {
         "id": "clashroyale_791_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_791_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_791_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_791_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_791_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_791_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30236,31 +30236,31 @@ const games = {
       {
         "id": "eafc24_792_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_792_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_792_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_792_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_792_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30273,37 +30273,37 @@ const games = {
       {
         "id": "tiktok_793_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_793_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_793_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_793_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_793_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_793_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30316,31 +30316,31 @@ const games = {
       {
         "id": "steamwallet_794_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_794_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_794_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_794_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_794_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -30353,25 +30353,25 @@ const games = {
       {
         "id": "playstationstore_795_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_795_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_795_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_795_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -30384,25 +30384,25 @@ const games = {
       {
         "id": "xboxgiftcard_796_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_796_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_796_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_796_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -30415,19 +30415,19 @@ const games = {
       {
         "id": "nintendoeshop_797_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_797_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_797_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -30440,37 +30440,37 @@ const games = {
       {
         "id": "pubgmobile_798_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_798_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_798_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_798_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_798_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_798_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30483,37 +30483,37 @@ const games = {
       {
         "id": "freefire_799_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_799_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_799_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_799_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_799_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_799_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -30526,37 +30526,37 @@ const games = {
       {
         "id": "highrise_800_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_800_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_800_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_800_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_800_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_800_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30569,31 +30569,31 @@ const games = {
       {
         "id": "roblox_801_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_801_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_801_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_801_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_801_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30606,25 +30606,25 @@ const games = {
       {
         "id": "fortnite_802_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_802_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_802_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_802_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -30637,37 +30637,37 @@ const games = {
       {
         "id": "callofdutymobile_803_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_803_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_803_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_803_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_803_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_803_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30680,37 +30680,37 @@ const games = {
       {
         "id": "genshinimpact_804_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_804_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_804_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_804_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_804_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_804_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30723,37 +30723,37 @@ const games = {
       {
         "id": "mobilelegends_805_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_805_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_805_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_805_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_805_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_805_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30766,31 +30766,31 @@ const games = {
       {
         "id": "leagueoflegends_806_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_806_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_806_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_806_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_806_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -30803,37 +30803,37 @@ const games = {
       {
         "id": "valorant_807_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_807_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_807_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_807_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_807_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_807_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30846,31 +30846,31 @@ const games = {
       {
         "id": "clashofclans_808_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_808_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_808_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_808_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_808_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30883,25 +30883,25 @@ const games = {
       {
         "id": "apexlegendsmobile_809_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_809_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_809_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_809_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30914,31 +30914,31 @@ const games = {
       {
         "id": "minecraft_810_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_810_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_810_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_810_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_810_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -30951,37 +30951,37 @@ const games = {
       {
         "id": "brawlstars_811_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_811_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_811_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_811_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_811_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_811_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -30994,37 +30994,37 @@ const games = {
       {
         "id": "clashroyale_812_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_812_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_812_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_812_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_812_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_812_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31037,31 +31037,31 @@ const games = {
       {
         "id": "eafc24_813_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_813_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_813_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_813_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_813_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31074,37 +31074,37 @@ const games = {
       {
         "id": "tiktok_814_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_814_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_814_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_814_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_814_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_814_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31117,31 +31117,31 @@ const games = {
       {
         "id": "steamwallet_815_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_815_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_815_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_815_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_815_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -31154,25 +31154,25 @@ const games = {
       {
         "id": "playstationstore_816_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_816_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_816_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_816_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -31185,25 +31185,25 @@ const games = {
       {
         "id": "xboxgiftcard_817_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_817_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_817_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_817_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -31216,19 +31216,19 @@ const games = {
       {
         "id": "nintendoeshop_818_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_818_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_818_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -31241,37 +31241,37 @@ const games = {
       {
         "id": "pubgmobile_819_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_819_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_819_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_819_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_819_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_819_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31284,37 +31284,37 @@ const games = {
       {
         "id": "freefire_820_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_820_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_820_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_820_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_820_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_820_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -31327,37 +31327,37 @@ const games = {
       {
         "id": "highrise_821_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_821_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_821_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_821_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_821_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_821_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31370,31 +31370,31 @@ const games = {
       {
         "id": "roblox_822_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_822_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_822_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_822_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_822_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31407,25 +31407,25 @@ const games = {
       {
         "id": "fortnite_823_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_823_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_823_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_823_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -31438,37 +31438,37 @@ const games = {
       {
         "id": "callofdutymobile_824_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_824_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_824_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_824_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_824_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_824_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31481,37 +31481,37 @@ const games = {
       {
         "id": "genshinimpact_825_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_825_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_825_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_825_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_825_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_825_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31524,37 +31524,37 @@ const games = {
       {
         "id": "mobilelegends_826_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_826_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_826_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_826_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_826_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_826_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31567,31 +31567,31 @@ const games = {
       {
         "id": "leagueoflegends_827_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_827_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_827_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_827_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_827_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -31604,37 +31604,37 @@ const games = {
       {
         "id": "valorant_828_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_828_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_828_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_828_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_828_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_828_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31647,31 +31647,31 @@ const games = {
       {
         "id": "clashofclans_829_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_829_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_829_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_829_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_829_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31684,25 +31684,25 @@ const games = {
       {
         "id": "apexlegendsmobile_830_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_830_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_830_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_830_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31715,31 +31715,31 @@ const games = {
       {
         "id": "minecraft_831_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_831_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_831_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_831_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_831_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -31752,37 +31752,37 @@ const games = {
       {
         "id": "brawlstars_832_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_832_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_832_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_832_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_832_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_832_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31795,37 +31795,37 @@ const games = {
       {
         "id": "clashroyale_833_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_833_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_833_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_833_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_833_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_833_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31838,31 +31838,31 @@ const games = {
       {
         "id": "eafc24_834_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_834_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_834_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_834_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_834_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31875,37 +31875,37 @@ const games = {
       {
         "id": "tiktok_835_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_835_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_835_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_835_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_835_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_835_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -31918,31 +31918,31 @@ const games = {
       {
         "id": "steamwallet_836_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_836_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_836_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_836_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_836_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -31955,25 +31955,25 @@ const games = {
       {
         "id": "playstationstore_837_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_837_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_837_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_837_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -31986,25 +31986,25 @@ const games = {
       {
         "id": "xboxgiftcard_838_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_838_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_838_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_838_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -32017,19 +32017,19 @@ const games = {
       {
         "id": "nintendoeshop_839_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_839_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_839_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -32042,37 +32042,37 @@ const games = {
       {
         "id": "pubgmobile_840_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_840_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_840_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_840_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_840_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_840_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32085,37 +32085,37 @@ const games = {
       {
         "id": "freefire_841_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_841_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_841_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_841_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_841_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_841_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -32128,37 +32128,37 @@ const games = {
       {
         "id": "highrise_842_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_842_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_842_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_842_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_842_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_842_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32171,31 +32171,31 @@ const games = {
       {
         "id": "roblox_843_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_843_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_843_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_843_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_843_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32208,25 +32208,25 @@ const games = {
       {
         "id": "fortnite_844_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_844_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_844_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_844_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -32239,37 +32239,37 @@ const games = {
       {
         "id": "callofdutymobile_845_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_845_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_845_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_845_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_845_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_845_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32282,37 +32282,37 @@ const games = {
       {
         "id": "genshinimpact_846_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_846_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_846_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_846_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_846_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_846_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32325,37 +32325,37 @@ const games = {
       {
         "id": "mobilelegends_847_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_847_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_847_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_847_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_847_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_847_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32368,31 +32368,31 @@ const games = {
       {
         "id": "leagueoflegends_848_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_848_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_848_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_848_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_848_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -32405,37 +32405,37 @@ const games = {
       {
         "id": "valorant_849_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_849_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_849_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_849_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_849_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_849_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32448,31 +32448,31 @@ const games = {
       {
         "id": "clashofclans_850_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_850_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_850_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_850_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_850_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32485,25 +32485,25 @@ const games = {
       {
         "id": "apexlegendsmobile_851_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_851_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_851_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_851_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32516,31 +32516,31 @@ const games = {
       {
         "id": "minecraft_852_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_852_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_852_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_852_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_852_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -32553,37 +32553,37 @@ const games = {
       {
         "id": "brawlstars_853_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_853_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_853_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_853_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_853_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_853_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32596,37 +32596,37 @@ const games = {
       {
         "id": "clashroyale_854_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_854_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_854_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_854_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_854_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_854_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32639,31 +32639,31 @@ const games = {
       {
         "id": "eafc24_855_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_855_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_855_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_855_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_855_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32676,37 +32676,37 @@ const games = {
       {
         "id": "tiktok_856_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_856_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_856_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_856_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_856_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_856_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32719,31 +32719,31 @@ const games = {
       {
         "id": "steamwallet_857_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_857_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_857_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_857_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_857_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -32756,25 +32756,25 @@ const games = {
       {
         "id": "playstationstore_858_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_858_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_858_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_858_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -32787,25 +32787,25 @@ const games = {
       {
         "id": "xboxgiftcard_859_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_859_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_859_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_859_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -32818,19 +32818,19 @@ const games = {
       {
         "id": "nintendoeshop_860_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_860_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_860_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -32843,37 +32843,37 @@ const games = {
       {
         "id": "pubgmobile_861_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_861_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_861_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_861_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_861_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_861_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32886,37 +32886,37 @@ const games = {
       {
         "id": "freefire_862_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_862_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_862_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_862_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_862_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_862_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -32929,37 +32929,37 @@ const games = {
       {
         "id": "highrise_863_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_863_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_863_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_863_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_863_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_863_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -32972,31 +32972,31 @@ const games = {
       {
         "id": "roblox_864_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_864_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_864_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_864_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_864_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33009,25 +33009,25 @@ const games = {
       {
         "id": "fortnite_865_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_865_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_865_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_865_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -33040,37 +33040,37 @@ const games = {
       {
         "id": "callofdutymobile_866_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_866_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_866_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_866_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_866_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_866_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33083,37 +33083,37 @@ const games = {
       {
         "id": "genshinimpact_867_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_867_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_867_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_867_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_867_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_867_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33126,37 +33126,37 @@ const games = {
       {
         "id": "mobilelegends_868_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_868_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_868_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_868_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_868_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_868_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33169,31 +33169,31 @@ const games = {
       {
         "id": "leagueoflegends_869_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_869_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_869_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_869_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_869_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -33206,37 +33206,37 @@ const games = {
       {
         "id": "valorant_870_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_870_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_870_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_870_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_870_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_870_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33249,31 +33249,31 @@ const games = {
       {
         "id": "clashofclans_871_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_871_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_871_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_871_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_871_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33286,25 +33286,25 @@ const games = {
       {
         "id": "apexlegendsmobile_872_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_872_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_872_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_872_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33317,31 +33317,31 @@ const games = {
       {
         "id": "minecraft_873_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_873_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_873_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_873_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_873_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -33354,37 +33354,37 @@ const games = {
       {
         "id": "brawlstars_874_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_874_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_874_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_874_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_874_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_874_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33397,37 +33397,37 @@ const games = {
       {
         "id": "clashroyale_875_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_875_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_875_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_875_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_875_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_875_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33440,31 +33440,31 @@ const games = {
       {
         "id": "eafc24_876_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_876_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_876_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_876_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_876_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33477,37 +33477,37 @@ const games = {
       {
         "id": "tiktok_877_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_877_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_877_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_877_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_877_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_877_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33520,31 +33520,31 @@ const games = {
       {
         "id": "steamwallet_878_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_878_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_878_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_878_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_878_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -33557,25 +33557,25 @@ const games = {
       {
         "id": "playstationstore_879_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_879_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_879_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_879_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -33588,25 +33588,25 @@ const games = {
       {
         "id": "xboxgiftcard_880_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_880_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_880_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_880_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -33619,19 +33619,19 @@ const games = {
       {
         "id": "nintendoeshop_881_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_881_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_881_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -33644,37 +33644,37 @@ const games = {
       {
         "id": "pubgmobile_882_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_882_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_882_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_882_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_882_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_882_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33687,37 +33687,37 @@ const games = {
       {
         "id": "freefire_883_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_883_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_883_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_883_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_883_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_883_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -33730,37 +33730,37 @@ const games = {
       {
         "id": "highrise_884_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_884_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_884_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_884_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_884_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_884_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33773,31 +33773,31 @@ const games = {
       {
         "id": "roblox_885_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_885_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_885_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_885_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_885_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33810,25 +33810,25 @@ const games = {
       {
         "id": "fortnite_886_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_886_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_886_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_886_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -33841,37 +33841,37 @@ const games = {
       {
         "id": "callofdutymobile_887_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_887_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_887_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_887_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_887_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_887_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33884,37 +33884,37 @@ const games = {
       {
         "id": "genshinimpact_888_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_888_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_888_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_888_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_888_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_888_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33927,37 +33927,37 @@ const games = {
       {
         "id": "mobilelegends_889_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_889_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_889_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_889_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_889_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_889_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -33970,31 +33970,31 @@ const games = {
       {
         "id": "leagueoflegends_890_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_890_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_890_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_890_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_890_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -34007,37 +34007,37 @@ const games = {
       {
         "id": "valorant_891_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_891_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_891_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_891_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_891_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_891_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34050,31 +34050,31 @@ const games = {
       {
         "id": "clashofclans_892_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_892_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_892_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_892_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_892_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34087,25 +34087,25 @@ const games = {
       {
         "id": "apexlegendsmobile_893_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_893_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_893_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_893_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34118,31 +34118,31 @@ const games = {
       {
         "id": "minecraft_894_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_894_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_894_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_894_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_894_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -34155,37 +34155,37 @@ const games = {
       {
         "id": "brawlstars_895_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_895_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_895_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_895_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_895_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_895_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34198,37 +34198,37 @@ const games = {
       {
         "id": "clashroyale_896_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_896_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_896_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_896_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_896_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_896_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34241,31 +34241,31 @@ const games = {
       {
         "id": "eafc24_897_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_897_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_897_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_897_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_897_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34278,37 +34278,37 @@ const games = {
       {
         "id": "tiktok_898_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_898_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_898_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_898_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_898_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_898_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34321,31 +34321,31 @@ const games = {
       {
         "id": "steamwallet_899_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_899_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_899_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_899_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_899_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -34358,25 +34358,25 @@ const games = {
       {
         "id": "playstationstore_900_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_900_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_900_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_900_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -34389,25 +34389,25 @@ const games = {
       {
         "id": "xboxgiftcard_901_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_901_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_901_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_901_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -34420,19 +34420,19 @@ const games = {
       {
         "id": "nintendoeshop_902_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_902_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_902_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -34445,37 +34445,37 @@ const games = {
       {
         "id": "pubgmobile_903_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_903_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_903_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_903_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_903_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_903_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34488,37 +34488,37 @@ const games = {
       {
         "id": "freefire_904_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_904_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_904_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_904_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_904_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_904_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -34531,37 +34531,37 @@ const games = {
       {
         "id": "highrise_905_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_905_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_905_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_905_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_905_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_905_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34574,31 +34574,31 @@ const games = {
       {
         "id": "roblox_906_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_906_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_906_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_906_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_906_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34611,25 +34611,25 @@ const games = {
       {
         "id": "fortnite_907_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_907_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_907_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_907_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -34642,37 +34642,37 @@ const games = {
       {
         "id": "callofdutymobile_908_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_908_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_908_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_908_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_908_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_908_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34685,37 +34685,37 @@ const games = {
       {
         "id": "genshinimpact_909_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_909_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_909_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_909_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_909_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_909_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34728,37 +34728,37 @@ const games = {
       {
         "id": "mobilelegends_910_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_910_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_910_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_910_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_910_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_910_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34771,31 +34771,31 @@ const games = {
       {
         "id": "leagueoflegends_911_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_911_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_911_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_911_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_911_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -34808,37 +34808,37 @@ const games = {
       {
         "id": "valorant_912_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_912_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_912_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_912_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_912_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_912_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34851,31 +34851,31 @@ const games = {
       {
         "id": "clashofclans_913_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_913_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_913_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_913_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_913_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34888,25 +34888,25 @@ const games = {
       {
         "id": "apexlegendsmobile_914_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_914_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_914_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_914_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34919,31 +34919,31 @@ const games = {
       {
         "id": "minecraft_915_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_915_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_915_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_915_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_915_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -34956,37 +34956,37 @@ const games = {
       {
         "id": "brawlstars_916_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_916_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_916_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_916_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_916_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_916_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -34999,37 +34999,37 @@ const games = {
       {
         "id": "clashroyale_917_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_917_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_917_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_917_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_917_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_917_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35042,31 +35042,31 @@ const games = {
       {
         "id": "eafc24_918_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_918_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_918_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_918_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_918_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35079,37 +35079,37 @@ const games = {
       {
         "id": "tiktok_919_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_919_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_919_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_919_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_919_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_919_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35122,31 +35122,31 @@ const games = {
       {
         "id": "steamwallet_920_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_920_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_920_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_920_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_920_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -35159,25 +35159,25 @@ const games = {
       {
         "id": "playstationstore_921_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_921_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_921_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_921_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -35190,25 +35190,25 @@ const games = {
       {
         "id": "xboxgiftcard_922_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_922_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_922_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_922_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -35221,19 +35221,19 @@ const games = {
       {
         "id": "nintendoeshop_923_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_923_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_923_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -35246,37 +35246,37 @@ const games = {
       {
         "id": "pubgmobile_924_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_924_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_924_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_924_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_924_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_924_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35289,37 +35289,37 @@ const games = {
       {
         "id": "freefire_925_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_925_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_925_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_925_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_925_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_925_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -35332,37 +35332,37 @@ const games = {
       {
         "id": "highrise_926_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_926_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_926_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_926_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_926_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_926_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35375,31 +35375,31 @@ const games = {
       {
         "id": "roblox_927_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_927_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_927_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_927_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_927_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35412,25 +35412,25 @@ const games = {
       {
         "id": "fortnite_928_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_928_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_928_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_928_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -35443,37 +35443,37 @@ const games = {
       {
         "id": "callofdutymobile_929_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_929_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_929_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_929_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_929_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_929_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35486,37 +35486,37 @@ const games = {
       {
         "id": "genshinimpact_930_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_930_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_930_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_930_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_930_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_930_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35529,37 +35529,37 @@ const games = {
       {
         "id": "mobilelegends_931_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_931_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_931_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_931_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_931_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_931_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35572,31 +35572,31 @@ const games = {
       {
         "id": "leagueoflegends_932_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_932_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_932_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_932_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_932_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -35609,37 +35609,37 @@ const games = {
       {
         "id": "valorant_933_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_933_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_933_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_933_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_933_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_933_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35652,31 +35652,31 @@ const games = {
       {
         "id": "clashofclans_934_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_934_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_934_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_934_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_934_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35689,25 +35689,25 @@ const games = {
       {
         "id": "apexlegendsmobile_935_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_935_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_935_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_935_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35720,31 +35720,31 @@ const games = {
       {
         "id": "minecraft_936_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_936_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_936_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_936_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_936_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -35757,37 +35757,37 @@ const games = {
       {
         "id": "brawlstars_937_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_937_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_937_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_937_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_937_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_937_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35800,37 +35800,37 @@ const games = {
       {
         "id": "clashroyale_938_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_938_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_938_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_938_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_938_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_938_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35843,31 +35843,31 @@ const games = {
       {
         "id": "eafc24_939_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_939_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_939_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_939_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_939_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35880,37 +35880,37 @@ const games = {
       {
         "id": "tiktok_940_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_940_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_940_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_940_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_940_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_940_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -35923,31 +35923,31 @@ const games = {
       {
         "id": "steamwallet_941_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_941_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_941_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_941_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_941_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -35960,25 +35960,25 @@ const games = {
       {
         "id": "playstationstore_942_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_942_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_942_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_942_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -35991,25 +35991,25 @@ const games = {
       {
         "id": "xboxgiftcard_943_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_943_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_943_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_943_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -36022,19 +36022,19 @@ const games = {
       {
         "id": "nintendoeshop_944_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_944_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_944_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -36047,37 +36047,37 @@ const games = {
       {
         "id": "pubgmobile_945_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_945_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_945_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_945_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_945_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_945_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36090,37 +36090,37 @@ const games = {
       {
         "id": "freefire_946_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_946_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_946_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_946_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_946_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_946_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -36133,37 +36133,37 @@ const games = {
       {
         "id": "highrise_947_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_947_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_947_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_947_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_947_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_947_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36176,31 +36176,31 @@ const games = {
       {
         "id": "roblox_948_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_948_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_948_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_948_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_948_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36213,25 +36213,25 @@ const games = {
       {
         "id": "fortnite_949_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_949_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_949_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_949_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -36244,37 +36244,37 @@ const games = {
       {
         "id": "callofdutymobile_950_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_950_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_950_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_950_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_950_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_950_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36287,37 +36287,37 @@ const games = {
       {
         "id": "genshinimpact_951_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_951_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_951_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_951_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_951_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_951_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36330,37 +36330,37 @@ const games = {
       {
         "id": "mobilelegends_952_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_952_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_952_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_952_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_952_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_952_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36373,31 +36373,31 @@ const games = {
       {
         "id": "leagueoflegends_953_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_953_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_953_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_953_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_953_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -36410,37 +36410,37 @@ const games = {
       {
         "id": "valorant_954_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_954_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_954_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_954_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_954_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_954_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36453,31 +36453,31 @@ const games = {
       {
         "id": "clashofclans_955_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_955_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_955_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_955_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_955_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36490,25 +36490,25 @@ const games = {
       {
         "id": "apexlegendsmobile_956_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_956_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_956_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_956_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36521,31 +36521,31 @@ const games = {
       {
         "id": "minecraft_957_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_957_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_957_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_957_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_957_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -36558,37 +36558,37 @@ const games = {
       {
         "id": "brawlstars_958_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_958_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_958_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_958_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_958_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_958_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36601,37 +36601,37 @@ const games = {
       {
         "id": "clashroyale_959_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_959_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_959_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_959_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_959_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_959_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36644,31 +36644,31 @@ const games = {
       {
         "id": "eafc24_960_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_960_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_960_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_960_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_960_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36681,37 +36681,37 @@ const games = {
       {
         "id": "tiktok_961_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_961_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_961_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_961_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_961_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_961_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36724,31 +36724,31 @@ const games = {
       {
         "id": "steamwallet_962_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_962_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_962_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_962_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_962_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -36761,25 +36761,25 @@ const games = {
       {
         "id": "playstationstore_963_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_963_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_963_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_963_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -36792,25 +36792,25 @@ const games = {
       {
         "id": "xboxgiftcard_964_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_964_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_964_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_964_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -36823,19 +36823,19 @@ const games = {
       {
         "id": "nintendoeshop_965_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_965_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_965_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -36848,37 +36848,37 @@ const games = {
       {
         "id": "pubgmobile_966_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_966_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_966_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_966_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_966_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_966_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36891,37 +36891,37 @@ const games = {
       {
         "id": "freefire_967_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_967_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_967_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_967_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_967_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_967_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -36934,37 +36934,37 @@ const games = {
       {
         "id": "highrise_968_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_968_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_968_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_968_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_968_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_968_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -36977,31 +36977,31 @@ const games = {
       {
         "id": "roblox_969_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_969_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_969_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_969_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_969_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37014,25 +37014,25 @@ const games = {
       {
         "id": "fortnite_970_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_970_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_970_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_970_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -37045,37 +37045,37 @@ const games = {
       {
         "id": "callofdutymobile_971_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_971_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_971_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_971_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_971_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_971_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37088,37 +37088,37 @@ const games = {
       {
         "id": "genshinimpact_972_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_972_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_972_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_972_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_972_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_972_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37131,37 +37131,37 @@ const games = {
       {
         "id": "mobilelegends_973_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_973_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_973_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_973_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_973_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_973_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37174,31 +37174,31 @@ const games = {
       {
         "id": "leagueoflegends_974_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_974_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_974_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_974_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_974_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -37211,37 +37211,37 @@ const games = {
       {
         "id": "valorant_975_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_975_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_975_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_975_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_975_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_975_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37254,31 +37254,31 @@ const games = {
       {
         "id": "clashofclans_976_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_976_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_976_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_976_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_976_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37291,25 +37291,25 @@ const games = {
       {
         "id": "apexlegendsmobile_977_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_977_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_977_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_977_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37322,31 +37322,31 @@ const games = {
       {
         "id": "minecraft_978_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_978_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_978_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_978_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_978_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -37359,37 +37359,37 @@ const games = {
       {
         "id": "brawlstars_979_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_979_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_979_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_979_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_979_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_979_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37402,37 +37402,37 @@ const games = {
       {
         "id": "clashroyale_980_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_980_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_980_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_980_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_980_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_980_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37445,31 +37445,31 @@ const games = {
       {
         "id": "eafc24_981_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_981_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_981_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_981_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_981_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37482,37 +37482,37 @@ const games = {
       {
         "id": "tiktok_982_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_982_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_982_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_982_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_982_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_982_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37525,31 +37525,31 @@ const games = {
       {
         "id": "steamwallet_983_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_983_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_983_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_983_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_983_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -37562,25 +37562,25 @@ const games = {
       {
         "id": "playstationstore_984_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "playstationstore_984_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "playstationstore_984_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "playstationstore_984_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -37593,25 +37593,25 @@ const games = {
       {
         "id": "xboxgiftcard_985_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_985_1",
         "amount": "$25 Card",
-        "price": 25,
+        "price": 22.5,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_985_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "xboxgiftcard_985_3",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
@@ -37624,19 +37624,19 @@ const games = {
       {
         "id": "nintendoeshop_986_0",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_986_1",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "nintendoeshop_986_2",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       }
     ]
@@ -37649,37 +37649,37 @@ const games = {
       {
         "id": "pubgmobile_987_0",
         "amount": "60 UC",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_987_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_987_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_987_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_987_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_987_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37692,37 +37692,37 @@ const games = {
       {
         "id": "freefire_988_0",
         "amount": "100 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "freefire_988_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.69,
         "currency": "USD"
       },
       {
         "id": "freefire_988_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_988_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_988_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_988_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -37735,37 +37735,37 @@ const games = {
       {
         "id": "highrise_989_0",
         "amount": "100 جولد",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "highrise_989_1",
         "amount": "550 جولد",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "highrise_989_2",
         "amount": "1200 جولد",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "highrise_989_3",
         "amount": "2500 جولد",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "highrise_989_4",
         "amount": "6500 جولد",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "highrise_989_5",
         "amount": "14000 جولد",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37778,31 +37778,31 @@ const games = {
       {
         "id": "roblox_990_0",
         "amount": "400 Robux",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "roblox_990_1",
         "amount": "800 Robux",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "roblox_990_2",
         "amount": "1700 Robux",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "roblox_990_3",
         "amount": "4500 Robux",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "roblox_990_4",
         "amount": "10000 Robux",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37815,25 +37815,25 @@ const games = {
       {
         "id": "fortnite_991_0",
         "amount": "1000 V-Bucks",
-        "price": 8.99,
+        "price": 8.09,
         "currency": "USD"
       },
       {
         "id": "fortnite_991_1",
         "amount": "2800 V-Bucks",
-        "price": 22.99,
+        "price": 20.69,
         "currency": "USD"
       },
       {
         "id": "fortnite_991_2",
         "amount": "5000 V-Bucks",
-        "price": 36.99,
+        "price": 33.29,
         "currency": "USD"
       },
       {
         "id": "fortnite_991_3",
         "amount": "13500 V-Bucks",
-        "price": 89.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
@@ -37846,37 +37846,37 @@ const games = {
       {
         "id": "callofdutymobile_992_0",
         "amount": "80 CP",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_992_1",
         "amount": "420 CP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_992_2",
         "amount": "880 CP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_992_3",
         "amount": "2400 CP",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_992_4",
         "amount": "5000 CP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "callofdutymobile_992_5",
         "amount": "10800 CP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37889,37 +37889,37 @@ const games = {
       {
         "id": "genshinimpact_993_0",
         "amount": "60 Genesis Crystals",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_993_1",
         "amount": "300 Genesis Crystals",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_993_2",
         "amount": "980 Genesis Crystals",
-        "price": 14.99,
+        "price": 13.49,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_993_3",
         "amount": "1980 Genesis Crystals",
-        "price": 29.99,
+        "price": 26.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_993_4",
         "amount": "3280 Genesis Crystals",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "genshinimpact_993_5",
         "amount": "6480 Genesis Crystals",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37932,37 +37932,37 @@ const games = {
       {
         "id": "mobilelegends_994_0",
         "amount": "50 Diamonds",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_994_1",
         "amount": "250 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_994_2",
         "amount": "500 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_994_3",
         "amount": "1000 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_994_4",
         "amount": "2500 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "mobilelegends_994_5",
         "amount": "5000 Diamonds",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -37975,31 +37975,31 @@ const games = {
       {
         "id": "leagueoflegends_995_0",
         "amount": "575 RP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_995_1",
         "amount": "1275 RP",
-        "price": 10.99,
+        "price": 9.89,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_995_2",
         "amount": "2525 RP",
-        "price": 21.99,
+        "price": 19.79,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_995_3",
         "amount": "4025 RP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "leagueoflegends_995_4",
         "amount": "6250 RP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -38012,37 +38012,37 @@ const games = {
       {
         "id": "valorant_996_0",
         "amount": "475 VP",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "valorant_996_1",
         "amount": "1000 VP",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "valorant_996_2",
         "amount": "2050 VP",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "valorant_996_3",
         "amount": "3650 VP",
-        "price": 34.99,
+        "price": 31.49,
         "currency": "USD"
       },
       {
         "id": "valorant_996_4",
         "amount": "5350 VP",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "valorant_996_5",
         "amount": "11000 VP",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38055,31 +38055,31 @@ const games = {
       {
         "id": "clashofclans_997_0",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashofclans_997_1",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_997_2",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_997_3",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashofclans_997_4",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38092,25 +38092,25 @@ const games = {
       {
         "id": "apexlegendsmobile_998_0",
         "amount": "1000 Syndicate Gold",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_998_1",
         "amount": "2150 Syndicate Gold",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_998_2",
         "amount": "4350 Syndicate Gold",
-        "price": 39.99,
+        "price": 35.99,
         "currency": "USD"
       },
       {
         "id": "apexlegendsmobile_998_3",
         "amount": "11500 Syndicate Gold",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38123,31 +38123,31 @@ const games = {
       {
         "id": "minecraft_999_0",
         "amount": "320 Minecoins",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "minecraft_999_1",
         "amount": "1020 Minecoins",
-        "price": 5.99,
+        "price": 5.39,
         "currency": "USD"
       },
       {
         "id": "minecraft_999_2",
         "amount": "1720 Minecoins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_999_3",
         "amount": "3500 Minecoins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "minecraft_999_4",
         "amount": "8800 Minecoins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
@@ -38160,37 +38160,37 @@ const games = {
       {
         "id": "brawlstars_1000_0",
         "amount": "30 Gems",
-        "price": 1.99,
+        "price": 1.79,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1000_1",
         "amount": "80 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1000_2",
         "amount": "170 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1000_3",
         "amount": "360 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1000_4",
         "amount": "950 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "brawlstars_1000_5",
         "amount": "2000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38203,37 +38203,37 @@ const games = {
       {
         "id": "clashroyale_1001_0",
         "amount": "80 Gems",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1001_1",
         "amount": "500 Gems",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1001_2",
         "amount": "1200 Gems",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1001_3",
         "amount": "2500 Gems",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1001_4",
         "amount": "6500 Gems",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "clashroyale_1001_5",
         "amount": "14000 Gems",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38246,31 +38246,31 @@ const games = {
       {
         "id": "eafc24_1002_0",
         "amount": "500 FC Points",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_1002_1",
         "amount": "1050 FC Points",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_1002_2",
         "amount": "2800 FC Points",
-        "price": 24.99,
+        "price": 22.49,
         "currency": "USD"
       },
       {
         "id": "eafc24_1002_3",
         "amount": "5900 FC Points",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "eafc24_1002_4",
         "amount": "12000 FC Points",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38283,37 +38283,37 @@ const games = {
       {
         "id": "tiktok_1003_0",
         "amount": "70 Coins",
-        "price": 0.99,
+        "price": 0.89,
         "currency": "USD"
       },
       {
         "id": "tiktok_1003_1",
         "amount": "350 Coins",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "tiktok_1003_2",
         "amount": "700 Coins",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_1003_3",
         "amount": "1400 Coins",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_1003_4",
         "amount": "3500 Coins",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       },
       {
         "id": "tiktok_1003_5",
         "amount": "7000 Coins",
-        "price": 99.99,
+        "price": 89.99,
         "currency": "USD"
       }
     ]
@@ -38326,31 +38326,31 @@ const games = {
       {
         "id": "steamwallet_1004_0",
         "amount": "$5 Card",
-        "price": 5,
+        "price": 4.5,
         "currency": "USD"
       },
       {
         "id": "steamwallet_1004_1",
         "amount": "$10 Card",
-        "price": 10,
+        "price": 9,
         "currency": "USD"
       },
       {
         "id": "steamwallet_1004_2",
         "amount": "$20 Card",
-        "price": 20,
+        "price": 18,
         "currency": "USD"
       },
       {
         "id": "steamwallet_1004_3",
         "amount": "$50 Card",
-        "price": 50,
+        "price": 45,
         "currency": "USD"
       },
       {
         "id": "steamwallet_1004_4",
         "amount": "$100 Card",
-        "price": 100,
+        "price": 90,
         "currency": "USD"
       }
     ]
