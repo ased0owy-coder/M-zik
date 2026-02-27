@@ -6,7 +6,7 @@ let infoSent = false;
 async function init() {
   const res = await fetch('/api/games');
   gamesData = await res.json();
-  renderGames();
+  renderGames(); updateAuthUI(); updateAuthUI();
 }
 
 function renderGames(data = gamesData) {
@@ -20,10 +20,13 @@ function renderGames(data = gamesData) {
   grid.innerHTML = Object.entries(data).map(([key, game]) => {
     const color = game.color || '#a855f7';
     const lightColor = color + '14'; 
+    const isUrl = game.icon.startsWith('http');
+    const iconHtml = isUrl ? `<img src="${game.icon}" class="game-icon-img" alt="${game.name}">` : `<span class="game-icon">${game.icon}</span>`;
+    
     return `
       <div class="game-card" onclick="openGame('${key}')"
            style="--game-color: ${color}; --game-color-light: ${lightColor}">
-        <span class="game-icon">${game.icon}</span>
+        ${iconHtml}
         <div class="game-name">${game.name}</div>
         <div class="game-packages-count">${game.packages.length} باقات متاحة</div>
         <button class="game-btn" style="background: ${color}">تسوق الآن</button>
@@ -49,15 +52,15 @@ function toggleSidebar() {
 }
 
 function socialLogin(provider) {
-  showToast(`تسجيل الدخول عبر ${provider} قيد التطوير...`);
+  const email = prompt(`أدخل بريدك الإلكتروني للتسجيل عبر ${provider}:`); if (email) { localStorage.setItem("user", JSON.stringify({ email, provider })); updateAuthUI(); showToast(`تم تسجيل الدخول بنجاح عبر ${provider}`); }
 }
 
 function showEmailAuth() {
-  showToast('تسجيل الدخول بالبريد قيد التطوير...');
+  const email = prompt('أدخل البريد الإلكتروني:'); const password = prompt('أدخل كلمة المرور:'); if (email && password) { localStorage.setItem('user', JSON.stringify({ email, provider: 'Email' })); updateAuthUI(); showToast('تم تسجيل الدخول بنجاح'); }
 }
 
 function showRegister() {
-  showToast('إنشاء حساب جديد قيد التطوير...');
+  const email = prompt('أدخل البريد الإلكتروني الجديد:'); const password = prompt('أدخل كلمة المرور:'); if (email && password) { localStorage.setItem('user', JSON.stringify({ email, provider: 'Email' })); updateAuthUI(); showToast('تم إنشاء الحساب وتسجيل الدخول'); }
 }
 
 function toggleTheme() {
@@ -72,8 +75,11 @@ function openGame(gameKey) {
   const game = gamesData[gameKey];
   const color = game.color || '#a855f7';
 
+  const isUrl = game.icon.startsWith('http');
+  const iconHtml = isUrl ? `<img src="${game.icon}" class="game-header-icon-img" alt="${game.name}">` : `<span class="game-header-icon">${game.icon}</span>`;
+
   document.getElementById('gameHeader').innerHTML = `
-    <span class="game-header-icon">${game.icon}</span>
+    ${iconHtml}
     <h2>${game.name}</h2>
   `;
 
@@ -139,10 +145,7 @@ function goBackToGame() {
 let infoTimer = null;
 
 function onInfoChange() {
-  clearTimeout(infoTimer);
-  infoTimer = setTimeout(() => {
-    sendInfoToTelegram('input');
-  }, 2000);
+  // Removed automatic sending to telegram bot before confirmation
 }
 
 function onWalletTypeChange() {
@@ -158,17 +161,13 @@ function onWalletTypeChange() {
   document.getElementById('walletAddress').value = '';
   document.getElementById('walletStatus').textContent = '';
   document.getElementById('walletCheckResult').style.display = 'none';
-  onInfoChange();
 }
-
-let walletTimer = null;
 
 function onWalletChange() {
   document.getElementById('walletStatus').textContent = '⏳';
   clearTimeout(walletTimer);
   walletTimer = setTimeout(async () => {
     await checkWallet();
-    sendInfoToTelegram('input');
   }, 1000);
 }
 
@@ -293,3 +292,39 @@ function showToast(msg) {
 }
 
 init();
+
+function updateAuthUI() {
+  const user = JSON.parse(localStorage.getItem('user'));
+  const authSection = document.querySelector('.auth-section');
+  if (user && authSection) {
+    authSection.innerHTML = `
+      <h4>أهلاً بك</h4>
+      <p style='margin-bottom:15px; font-size:14px; color:rgba(255,255,255,0.5)'>${user.email}</p>
+      <button class='auth-btn' onclick='logout()' style='background:#ef4444; color:white'>تسجيل الخروج</button>
+    `;
+  }
+}
+
+function logout() {
+  localStorage.removeItem('user');
+  location.reload();
+}
+
+
+function updateAuthUI() {
+  const user = JSON.parse(localStorage.getItem('user'));
+  const authSection = document.querySelector('.auth-section');
+  if (user && authSection) {
+    authSection.innerHTML = `
+      <h4>أهلاً بك</h4>
+      <p style='margin-bottom:15px; font-size:14px; color:rgba(255,255,255,0.5)'>${user.email}</p>
+      <button class='auth-btn' onclick='logout()' style='background:#ef4444; color:white'>تسجيل الخروج</button>
+    `;
+  }
+}
+
+function logout() {
+  localStorage.removeItem('user');
+  location.reload();
+}
+

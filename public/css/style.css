@@ -344,7 +344,7 @@ body.dark-theme .header {
   background: radial-gradient(circle at 50% 0%, var(--game-color-light) 0%, transparent 70%);
 }
 
-.game-icon {
+.game-icon-img { width: 80px; height: 80px; object-fit: cover; border-radius: 12px; margin-bottom: 15px; } .game-header-icon-img { width: 100px; height: 100px; object-fit: cover; border-radius: 16px; margin-left: 20px; } .game-icon {
   font-size: 64px;
   margin-bottom: 16px;
   display: block;

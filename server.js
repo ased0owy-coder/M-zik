@@ -19,7 +19,7 @@ let telegramConfig = {
 const games = {
   "pubgmobile": {
     "name": "PUBG Mobile",
-    "icon": "🎮",
+    "icon": "https://m.media-amazon.com/images/I/719hUfC48vL.png",
     "color": "#f5a623",
     "packages": [
       {
@@ -31,38 +31,38 @@ const games = {
       {
         "id": "pubgmobile_1",
         "amount": "325 UC",
-        "price": 4.99,
+        "price": 3.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_2",
         "amount": "660 UC",
-        "price": 9.99,
+        "price": 7.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_3",
         "amount": "1800 UC",
-        "price": 24.99,
+        "price": 20.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_4",
         "amount": "3850 UC",
-        "price": 49.99,
+        "price": 40.99,
         "currency": "USD"
       },
       {
         "id": "pubgmobile_5",
         "amount": "8100 UC",
-        "price": 99.99,
+        "price": 80.99,
         "currency": "USD"
       }
     ]
   },
   "freefire": {
     "name": "Free Fire",
-    "icon": "💎",
+    "icon": "https://play-lh.googleusercontent.com/9G_0vAnbeS-zIuAnN9-AnI2S_EisV-u9Z8Vv6Z6Z5Z-Z-Z-Z-Z-Z-Z-Z-Z-Z-Z-Z",
     "color": "#ff5722",
     "packages": [
       {
@@ -74,31 +74,31 @@ const games = {
       {
         "id": "freefire_1",
         "amount": "310 Diamonds",
-        "price": 2.99,
+        "price": 2.49,
         "currency": "USD"
       },
       {
         "id": "freefire_2",
         "amount": "520 Diamonds",
-        "price": 4.99,
+        "price": 4.49,
         "currency": "USD"
       },
       {
         "id": "freefire_3",
         "amount": "1060 Diamonds",
-        "price": 9.99,
+        "price": 8.99,
         "currency": "USD"
       },
       {
         "id": "freefire_4",
         "amount": "2180 Diamonds",
-        "price": 19.99,
+        "price": 17.99,
         "currency": "USD"
       },
       {
         "id": "freefire_5",
         "amount": "5600 Diamonds",
-        "price": 49.99,
+        "price": 44.99,
         "currency": "USD"
       }
     ]
