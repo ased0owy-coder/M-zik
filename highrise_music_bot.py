@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from datetime import datetime
 from highrise import BaseBot, User, Position, AnchorPosition
-from highrise.models import SessionMetadata, GetMessagesRequest
+from highrise.models import SessionMetadata, GetMessagesRequest, Item
 from config import HighriseSettings, SystemFiles, StreamSettings, LogSettings
 from responses import BotResponses
 from tickets_system import TicketsSystem
@@ -45,6 +45,7 @@ class MusicBot(BaseBot):
         self.stream_url = StreamSettings.ZENO_STREAM_URL
         self.current_song = None
         self.bot_dances_file = "bot_dances.json"
+        self.bot_outfit_file = "bot_outfit.json"
         self.staff_cache_file = "staff_cache.json"
         self.owner_username = HighriseSettings.OWNER_USERNAME
         self.bot_username = None  # سيتم تعيينه عند البدء
@@ -265,6 +266,9 @@ class MusicBot(BaseBot):
                 HighriseSettings.BOT_POSITION_FACING
             ))
             logger.info(f"📍 Bot moved to fixed position: {HighriseSettings.BOT_POSITION_X}, {HighriseSettings.BOT_POSITION_Y}, {HighriseSettings.BOT_POSITION_Z}")
+
+            # تطبيق ملابس البوت من الملف
+            await self.apply_saved_outfit()
             
             # حفظ اسم البوت
             self.bot_username = session_metadata.user_id.split('|')[0] if '|' in session_metadata.user_id else None
@@ -323,6 +327,51 @@ class MusicBot(BaseBot):
             await self.start_continuous_dancing()
         except Exception as e:
             logger.error(f"❌ Error in on_start: {e}")
+
+    async def apply_saved_outfit(self):
+        """تحميل وتطبيق ملابس البوت المحفوظة من bot_outfit.json"""
+        try:
+            if not Path(self.bot_outfit_file).exists():
+                logger.info("👕 لا يوجد ملف ملابس محفوظ — تخطي تغيير الملابس")
+                return
+
+            with open(self.bot_outfit_file, 'r', encoding='utf-8') as f:
+                outfit_data = json.load(f)
+
+            items_data = outfit_data.get("items", [])
+            if not items_data:
+                logger.info("👕 ملف الملابس فارغ — تخطي تغيير الملابس")
+                return
+
+            outfit_items = [
+                Item(
+                    type=it.get("type", "clothing"),
+                    amount=it.get("amount", 1),
+                    id=it["id"],
+                    account_bound=it.get("account_bound", False),
+                    active_palette=it.get("active_palette", -1),
+                )
+                for it in items_data if it.get("id")
+            ]
+
+            await self.highrise.set_outfit(outfit=outfit_items)
+            logger.info(f"👕 تم تطبيق ملابس البوت ({len(outfit_items)} قطعة)")
+        except TypeError:
+            try:
+                outfit_items_simple = [
+                    Item(
+                        type=it.get("type", "clothing"),
+                        amount=it.get("amount", 1),
+                        id=it["id"],
+                    )
+                    for it in items_data if it.get("id")
+                ]
+                await self.highrise.set_outfit(outfit=outfit_items_simple)
+                logger.info(f"👕 تم تطبيق ملابس البوت ({len(outfit_items_simple)} قطعة)")
+            except Exception as e2:
+                logger.error(f"❌ فشل تطبيق ملابس البوت: {e2}")
+        except Exception as e:
+            logger.error(f"❌ فشل تطبيق ملابس البوت: {e}")
 
     async def run(self, room_id, api_token):
         """تشغيل البوت مع نظام إعادة الاتصال التلقائي"""

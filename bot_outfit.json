@@ -1,0 +1,13 @@
+{
+    "items": [
+        {"type": "clothing", "amount": 1, "id": "body-flesh"},
+        {"type": "clothing", "amount": 1, "id": "hair_back-n_pococorewards2020magicalundercut"},
+        {"type": "clothing", "amount": 1, "id": "hair_front-m_09"},
+        {"type": "clothing", "amount": 1, "id": "mouth-n_07"},
+        {"type": "clothing", "amount": 1, "id": "eye-m_01b"},
+        {"type": "clothing", "amount": 1, "id": "nose-n_03_b"},
+        {"type": "clothing", "amount": 1, "id": "eyebrow-n_06"},
+        {"type": "clothing", "amount": 1, "id": "shirt-n_room12019sweaterwithbuttondowngrey"},
+        {"type": "clothing", "amount": 1, "id": "pants-n_room12019formalslacksgrey"}
+    ]
+}
