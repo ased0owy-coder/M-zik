@@ -64,10 +64,10 @@ class HighriseSettings:
     
     # إعدادات موقع البوت عند بدء التشغيل
     # غيّر القيم حسب الموقع المطلوب
-    BOT_POSITION_X = 16.0
-    BOT_POSITION_Y = 14.75
-    BOT_POSITION_Z = 2.0
-    BOT_POSITION_FACING = "FrontLeft"  # الاتجاهات المتاحة: FrontRight, FrontLeft, BackRight, BackLeft
+    BOT_POSITION_X = 17.50
+    BOT_POSITION_Y = 1.0
+    BOT_POSITION_Z = 12.50
+    BOT_POSITION_FACING = "FrontRight"  # الاتجاهات المتاحة: FrontRight, FrontLeft, BackRight, BackLeft
 
 # قائمة الأغاني الافتراضية - تم إفراغها بناءً على طلب المستخدم
 DEFAULT_SONGS = []
