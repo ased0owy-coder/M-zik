@@ -541,6 +541,47 @@ class MusicBot(BaseBot):
         elif command == "!help":
             await self.show_help(user)
 
+        elif command in ("!مكاني", "!loc", "!location", "!pos"):
+            await self.show_user_location(user)
+
+    async def show_user_location(self, user: User):
+        """عرض إحداثيات وموقع المستخدم"""
+        try:
+            room_users = await self.highrise.get_room_users()
+            target_position = None
+            for u, position in room_users.content:
+                if u.id == user.id:
+                    target_position = position
+                    break
+
+            if target_position is None:
+                await self.highrise.chat(self.colorize(
+                    f"⚠️ @{user.username} لم أتمكن من تحديد موقعك.", "warning"
+                ))
+                return
+
+            if isinstance(target_position, Position):
+                msg = (
+                    f"📍 موقع @{user.username}:\n"
+                    f"X: {target_position.x:.2f} | "
+                    f"Y: {target_position.y:.2f} | "
+                    f"Z: {target_position.z:.2f} | "
+                    f"الاتجاه: {target_position.facing}"
+                )
+            elif isinstance(target_position, AnchorPosition):
+                msg = (
+                    f"📍 @{user.username} جالس على:\n"
+                    f"Anchor: {target_position.entity_id} (#{target_position.anchor_ix})"
+                )
+            else:
+                msg = f"📍 @{user.username} في موقع غير معروف."
+
+            await self.highrise.chat(self.colorize(msg, "info"))
+        except Exception as e:
+            await self.highrise.chat(self.colorize(
+                f"❌ حدث خطأ في جلب الموقع: {e}", "error"
+            ))
+
     async def show_help(self, user: User):
         """عرض قائمة الأوامر"""
         help_message = """📋 قائمة أوامر البوت:

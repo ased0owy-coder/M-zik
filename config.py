@@ -45,7 +45,7 @@ class HighriseSettings:
     BOT_TOKEN = os.environ.get("HIGHRISE_BOT_TOKEN", "c49a4763ad33e9260e67579723e266b75c93f8360303a64e95b2fead4a920370")
     ROOM_ID = os.environ.get("HIGHRISE_ROOM_ID", "69ebcb61283bc624b4aebd91")
     # قائمة الملاك - يمكن إضافة أكثر من مالك
-    OWNERS = ["SKP6", "_S7Q", "9O.S", "SKP.6", "7_e", "SA_D27"]
+    OWNERS = ["SU.E7", "_S7Q", "9O.S", "SKP.6", "7_e", "SA_D27"]
     
     @property
     def OWNER_USERNAME(self):
