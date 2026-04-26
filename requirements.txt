@@ -1,0 +1,6 @@
+aiohttp<3.10
+highrise-bot-sdk==24.1.0
+requests
+yt-dlp
+flask
+werkzeug
