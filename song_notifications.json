@@ -1,13 +1,13 @@
 {
-  "song_title": "يا نور يا نور",
-  "duration_formatted": "11:41",
-  "duration_seconds": 701,
-  "start_time": "2026-04-27T00:08:27.925169",
-  "end_time": "2026-04-27T00:20:08.925169",
-  "timestamp": "2026-04-27T00:08:27.925169",
+  "song_title": "Azer Bülbül - Ben Seninle Mutluyum",
+  "duration_formatted": "3:36",
+  "duration_seconds": 216,
+  "start_time": "2026-04-27T00:19:20.380331",
+  "end_time": "2026-04-27T00:22:56.380331",
+  "timestamp": "2026-04-27T00:19:20.380331",
   "requested_by": "افتراضي",
-  "current_progress": 0.4,
-  "elapsed_seconds": 2,
-  "elapsed_formatted": "0:02",
-  "remaining_formatted": "11:38"
+  "current_progress": 48.5,
+  "elapsed_seconds": 104,
+  "elapsed_formatted": "1:44",
+  "remaining_formatted": "1:51"
 }
