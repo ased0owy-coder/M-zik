@@ -69,7 +69,7 @@ def run_streamer():
         import traceback
         traceback.print_exc()
 
-def run_updates_server():
+def run_updates_server(port=None):
     """تشغيل سيرفر التحديثات"""
     try:
         import time
@@ -80,7 +80,8 @@ def run_updates_server():
         # استيراد وتشغيل السيرفر
         from updates_manager import app
         
-        port = int(os.environ.get('UPDATES_PORT', 8080))
+        if port is None:
+            port = int(os.environ.get('UPDATES_PORT', 8080))
         
         print("\n" + "=" * 60)
         print(f"🚀 سيرفر التحديثات يعمل على البورت: {port}")
@@ -106,9 +107,8 @@ def home():
         "timestamp": datetime.now().isoformat()
     }, 200
 
-def run_keep_alive():
+def run_keep_alive(port):
     try:
-        port = int(os.environ.get('PORT', 5000))
         logger.info(f"🌐 Keep Alive server starting on port {port}")
         keep_alive_app.run(host='0.0.0.0', port=port)
     except Exception as e:
@@ -123,12 +123,31 @@ def main():
     Path("downloads").mkdir(exist_ok=True)
     Path("backups").mkdir(exist_ok=True)
     
-    # Start Keep Alive in a thread
-    threading.Thread(target=run_keep_alive, daemon=True).start()
+    # ====================================================================
+    # كشف بيئة التشغيل (Replit / Wispbyte / محلي)
+    # في Wispbyte: يتم تعيين PORT عبر متغير البيئة وعادة بورت واحد فقط
+    # في Replit: نشغل بورتين (5000 للـ Keep Alive، 8080 للوحة التحكم)
+    # ====================================================================
+    env_port = os.environ.get('PORT')
+    is_single_port_host = env_port is not None and os.environ.get('UPDATES_PORT') is None
+    
+    if is_single_port_host:
+        # 🌐 وضع البورت الواحد (Wispbyte وما شابه)
+        main_port = int(env_port)
+        logger.info(f"🌍 تم اكتشاف بورت واحد ({main_port}) — تشغيل لوحة التحكم فقط على هذا البورت")
+        updates_process = multiprocessing.Process(
+            target=run_updates_server, args=(main_port,), name="UpdatesServer"
+        )
+    else:
+        # 🖥️ وضع البورتين (Replit أو محلي)
+        keep_alive_port = int(env_port) if env_port else 5000
+        threading.Thread(target=run_keep_alive, args=(keep_alive_port,), daemon=True).start()
+        updates_process = multiprocessing.Process(
+            target=run_updates_server, name="UpdatesServer"
+        )
 
     bot_process = multiprocessing.Process(target=run_bot, name="HighriseBot")
     streamer_process = multiprocessing.Process(target=run_streamer, name="ZenoStreamer")
-    updates_process = multiprocessing.Process(target=run_updates_server, name="UpdatesServer")
     
     bot_process.start()
     streamer_process.start()
