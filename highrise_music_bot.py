@@ -636,7 +636,7 @@ class MusicBot(BaseBot):
                 logger.warning(f"⚠️ تعذر تشغيل رقصة العريس: {e}")
 
             try:
-                await self.highrise.send_emote("dance-tiktok9", target_user.id)
+                await self.highrise.send_emote("emote-bashfulblush", target_user.id)
             except Exception as e:
                 logger.warning(f"⚠️ تعذر تشغيل رقصة العروس: {e}")
 
