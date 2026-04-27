@@ -593,6 +593,59 @@ class MusicBot(BaseBot):
         elif command in ("!مكاني", "!loc", "!location", "!pos"):
             await self.show_user_location(user)
 
+        elif command in ("!زوجني", "!marry", "!propose"):
+            await self.handle_marry_command(user, args)
+
+    async def handle_marry_command(self, user: User, args: str):
+        """أمر الزواج: الكاتب يرقص Proposing والمذكور يرقص SweetLittleMoves"""
+        try:
+            target_username = args.strip().lstrip('@').split()[0] if args.strip() else ""
+            if not target_username:
+                await self.highrise.chat(self.colorize(
+                    "💍 الاستخدام: !زوجني @اسم_الشخص", "warning"
+                ))
+                return
+
+            if target_username.lower() == user.username.lower():
+                await self.highrise.chat(self.colorize(
+                    f"😅 @{user.username} ما تقدر تتزوج نفسك!", "warning"
+                ))
+                return
+
+            room_users = await self.highrise.get_room_users()
+            target_user = None
+            for u, _ in room_users.content:
+                if u.username.lower() == target_username.lower():
+                    target_user = u
+                    break
+
+            if target_user is None:
+                await self.highrise.chat(self.colorize(
+                    f"❌ ما لقيت @{target_username} في الغرفة.", "error"
+                ))
+                return
+
+            await self.highrise.chat(self.colorize(
+                f"💍✨ @{user.username} يطلب الزواج من @{target_user.username} 💕",
+                "success"
+            ))
+
+            try:
+                await self.highrise.send_emote("emote-proposing", user.id)
+            except Exception as e:
+                logger.warning(f"⚠️ تعذر تشغيل رقصة العريس: {e}")
+
+            try:
+                await self.highrise.send_emote("dance-tiktok9", target_user.id)
+            except Exception as e:
+                logger.warning(f"⚠️ تعذر تشغيل رقصة العروس: {e}")
+
+        except Exception as e:
+            logger.error(f"❌ خطأ في أمر !زوجني: {e}")
+            await self.highrise.chat(self.colorize(
+                f"❌ حدث خطأ: {e}", "error"
+            ))
+
     async def show_user_location(self, user: User):
         """عرض إحداثيات وموقع المستخدم"""
         try:
