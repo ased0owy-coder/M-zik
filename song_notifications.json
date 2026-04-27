@@ -2,12 +2,12 @@
   "song_title": "يا نور يا نور",
   "duration_formatted": "11:41",
   "duration_seconds": 701,
-  "start_time": "2026-04-27T00:07:02.973686",
-  "end_time": "2026-04-27T00:18:43.973686",
-  "timestamp": "2026-04-27T00:07:02.973686",
+  "start_time": "2026-04-27T00:08:27.925169",
+  "end_time": "2026-04-27T00:20:08.925169",
+  "timestamp": "2026-04-27T00:08:27.925169",
   "requested_by": "افتراضي",
-  "current_progress": 7.4,
-  "elapsed_seconds": 51,
-  "elapsed_formatted": "0:51",
-  "remaining_formatted": "10:49"
+  "current_progress": 0.4,
+  "elapsed_seconds": 2,
+  "elapsed_formatted": "0:02",
+  "remaining_formatted": "11:38"
 }
